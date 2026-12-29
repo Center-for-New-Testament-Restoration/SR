@@ -1,0 +1,1439 @@
+\id 2TI Statistical Restoration (SR) Greek New Testament
+\rem Copyright © 2022-2026 by Alan Bunning. All rights reserved.
+\rem Released under Creative Commons Attribution 4.0 International License (CC BY 4.0).
+\rem You must give credit to Alan Bunning and the Center for New Testament Restoration, and any derivative work must likewise require that this attribution be included.
+\rem Generated on 12/28/2026.
+\usfm 3.0
+\ide UTF-8
+\h Πρὸς Τιμόθεον Β
+\toc1 Πρὸς Τιμόθεον Β
+\mt1 Πρὸς Τιμόθεον Β
+
+\c 1
+
+\p 
+\v 1
+\w Παῦλος|lemma="Παῦλος" x-strong="G39720" x-morph="Gr,N,....NMS"\w*,
+\w ἀπόστολος|lemma="ἀπόστολος" x-strong="G06520" x-morph="Gr,N,....NMS"\w*
+˚\w Χριστοῦ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....GMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....GMS"\w*,
+\w διὰ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w θελήματος|lemma="θέλημα" x-strong="G23070" x-morph="Gr,N,....GNS"\w*
+˚\w Θεοῦ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....GMS"\w*,
+\w κατʼ|lemma="κατά" x-strong="G25960" x-morph="Gr,P,......."\w*
+\w ἐπαγγελίαν|lemma="ἐπαγγελία" x-strong="G18600" x-morph="Gr,N,....AFS"\w*
+\w ζωῆς|lemma="ζωή" x-strong="G22220" x-morph="Gr,N,....GFS"\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....GFS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+˚\w Χριστῷ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....DMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....DMS"\w*,
+
+\v 2
+\w Τιμοθέῳ|lemma="Τιμόθεος" x-strong="G50950" x-morph="Gr,N,....DMS"\w*
+\w ἀγαπητῷ|lemma="ἀγαπητός" x-strong="G00270" x-morph="Gr,A,....DNS"\w*
+\w τέκνῳ|lemma="τέκνον" x-strong="G50430" x-morph="Gr,N,....DNS"\w*:
+\w χάρις|lemma="χάρις" x-strong="G54850" x-morph="Gr,N,....NFS"\w*,
+\w ἔλεος|lemma="ἔλεος" x-strong="G16560" x-morph="Gr,N,....NNS"\w*,
+\w εἰρήνη|lemma="εἰρήνη" x-strong="G15150" x-morph="Gr,N,....NFS"\w*,
+\w ἀπὸ|lemma="ἀπό" x-strong="G05750" x-morph="Gr,P,......."\w*
+˚\w Θεοῦ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....GMS"\w*
+\w Πατρὸς|lemma="πατήρ" x-strong="G39620" x-morph="Gr,N,....GMS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+˚\w Χριστοῦ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....GMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....GMS"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+˚\w Κυρίου|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....GMS"\w*
+\w ἡμῶν|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.P"\w*.
+
+\p 
+\v 3
+\w Χάριν|lemma="χάρις" x-strong="G54850" x-morph="Gr,N,....AFS"\w*
+\w ἔχω|lemma="ἔχω" x-strong="G21920" x-morph="Gr,V,IPA1..S"\w*
+\w τῷ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DMS"\w*
+˚\w Θεῷ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....DMS"\w*,
+\w ᾧ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....DMS"\w*
+\w λατρεύω|lemma="λατρεύω" x-strong="G30000" x-morph="Gr,V,IPA1..S"\w*
+\w ἀπὸ|lemma="ἀπό" x-strong="G05750" x-morph="Gr,P,......."\w*
+\w προγόνων|lemma="πρόγονος" x-strong="G42690" x-morph="Gr,S,....GMP"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w καθαρᾷ|lemma="καθαρός" x-strong="G25130" x-morph="Gr,A,....DFS"\w*
+\w συνειδήσει|lemma="συνείδησις" x-strong="G48930" x-morph="Gr,N,....DFS"\w*,
+\w ὡς|lemma="ὡς" x-strong="G56130" x-morph="Gr,C,......."\w*
+\w ἀδιάλειπτον|lemma="ἀδιάλειπτος" x-strong="G00880" x-morph="Gr,S,....AFS"\w*
+\w ἔχω|lemma="ἔχω" x-strong="G21920" x-morph="Gr,V,IPA1..S"\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w περὶ|lemma="περί" x-strong="G40120" x-morph="Gr,P,......."\w*
+\w σοῦ|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2G.S"\w*
+\w μνείαν|lemma="μνεία" x-strong="G34170" x-morph="Gr,N,....AFS"\w*,
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w ταῖς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFP"\w*
+\w δεήσεσίν|lemma="δέησις" x-strong="G11620" x-morph="Gr,N,....DFP"\w*
+\w μου|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*,
+\w νυκτὸς|lemma="νύξ" x-strong="G35710" x-morph="Gr,N,....GFS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἡμέρας|lemma="ἡμέρα" x-strong="G22500" x-morph="Gr,N,....GFS"\w*,
+
+\v 4
+\w ἐπιποθῶν|lemma="ἐπιποθέω" x-strong="G19710" x-morph="Gr,V,PPA.NMS"\w*
+\w σε|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2A.S"\w*
+\w ἰδεῖν|lemma="ὁράω" x-strong="G37080" x-morph="Gr,V,NAA...."\w*,
+\w μεμνημένος|lemma="μιμνῄσκω" x-strong="G34030" x-morph="Gr,V,PEM.NMS"\w*
+\w σου|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2G.S"\w*
+\w τῶν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GNP"\w*
+\w δακρύων|lemma="δάκρυον" x-strong="G11440" x-morph="Gr,N,....GNP"\w*,
+\w ἵνα|lemma="ἵνα" x-strong="G24430" x-morph="Gr,C,......."\w*
+\w χαρᾶς|lemma="χαρά" x-strong="G54790" x-morph="Gr,N,....GFS"\w*
+\w πληρωθῶ|lemma="πληρόω" x-strong="G41370" x-morph="Gr,V,SAP1..S"\w*,
+
+\v 5
+\w ὑπόμνησιν|lemma="ὑπόμνησις" x-strong="G52800" x-morph="Gr,N,....AFS"\w*
+\w λαβὼν|lemma="λαμβάνω" x-strong="G29830" x-morph="Gr,V,PAA.NMS"\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w σοὶ|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2D.S"\w*
+\w ἀνυποκρίτου|lemma="ἀνυπόκριτος" x-strong="G05050" x-morph="Gr,A,....GFS"\w*
+\w πίστεως|lemma="πίστις" x-strong="G41020" x-morph="Gr,N,....GFS"\w*,
+\w ἥτις|lemma="ὅστις" x-strong="G37480" x-morph="Gr,R,....NFS"\w*
+\w ἐνῴκησεν|lemma="ἐνοικέω" x-strong="G17740" x-morph="Gr,V,IAA3..S"\w*
+\w πρῶτον|lemma="πρῶτον" x-strong="G44120" x-morph="Gr,D,......."\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w μάμμῃ|lemma="μάμμη" x-strong="G31250" x-morph="Gr,N,....DFS"\w*
+\w σου|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2G.S"\w*,
+\w Λωΐδι|lemma="Λωΐς" x-strong="G30900" x-morph="Gr,N,....DFS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w μητρί|lemma="μήτηρ" x-strong="G33840" x-morph="Gr,N,....DFS"\w*
+\w σου|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2G.S"\w*,
+\w Εὐνίκῃ|lemma="Εὐνίκη" x-strong="G21310" x-morph="Gr,N,....DFS"\w*,
+\w πέπεισμαι|lemma="πείθω" x-strong="G39820" x-morph="Gr,V,IEP1..S"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w ὅτι|lemma="ὅτι" x-strong="G37540" x-morph="Gr,C,......."\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w σοί|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2D.S"\w*.
+
+\v 6
+\w Διʼ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w ἣν|lemma="ὅς" x-strong="G37390" x-morph="Gr,E,....AFS"\w*
+\w αἰτίαν|lemma="αἰτία" x-strong="G01560" x-morph="Gr,N,....AFS"\w*
+\w ἀναμιμνῄσκω|lemma="ἀναμιμνῄσκω" x-strong="G03630" x-morph="Gr,V,IPA1..S"\w*
+\w σε|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2A.S"\w*
+\w ἀναζωπυρεῖν|lemma="ἀναζωπυρέω" x-strong="G03290" x-morph="Gr,V,NPA...."\w*
+\w τὸ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....ANS"\w*
+\w χάρισμα|lemma="χάρισμα" x-strong="G54860" x-morph="Gr,N,....ANS"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+˚\w Θεοῦ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....GMS"\w*,
+\w ὅ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....NNS"\w*
+\w ἐστιν|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IPA3..S"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w σοὶ|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2D.S"\w*
+\w διὰ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFS"\w*
+\w ἐπιθέσεως|lemma="ἐπίθεσις" x-strong="G19360" x-morph="Gr,N,....GFS"\w*
+\w τῶν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFP"\w*
+\w χειρῶν|lemma="χείρ" x-strong="G54950" x-morph="Gr,N,....GFP"\w*
+\w μου|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*.
+
+\v 7
+\w Οὐ|lemma="οὐ" x-strong="G37560" x-morph="Gr,C,......."\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w ἔδωκεν|lemma="δίδωμι" x-strong="G13250" x-morph="Gr,V,IAA3..S"\w*
+\w ἡμῖν|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.P"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Θεὸς|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....NMS"\w*
+\w πνεῦμα|lemma="πνεῦμα" x-strong="G41510" x-morph="Gr,N,....ANS"\w*
+\w δειλίας|lemma="δειλία" x-strong="G11670" x-morph="Gr,N,....GFS"\w*,
+\w ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w δυνάμεως|lemma="δύναμις" x-strong="G14110" x-morph="Gr,N,....GFS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀγάπης|lemma="ἀγάπη" x-strong="G00260" x-morph="Gr,N,....GFS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w σωφρονισμοῦ|lemma="σωφρονισμός" x-strong="G49950" x-morph="Gr,N,....GMS"\w*.
+
+\p 
+\v 8
+\w Μὴ|lemma="μή" x-strong="G33610" x-morph="Gr,C,......."\w*
+\w οὖν|lemma="οὖν" x-strong="G37670" x-morph="Gr,C,......."\w*
+\w ἐπαισχυνθῇς|lemma="ἐπαισχύνομαι" x-strong="G18700" x-morph="Gr,V,SAP2..S"\w*
+\w τὸ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....ANS"\w*
+\w μαρτύριον|lemma="μαρτύριον" x-strong="G31420" x-morph="Gr,N,....ANS"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+˚\w Κυρίου|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....GMS"\w*
+\w ἡμῶν|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.P"\w*,
+\w μηδὲ|lemma="μηδέ" x-strong="G33660" x-morph="Gr,C,......."\w*
+\w ἐμὲ|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*,
+\w τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w δέσμιον|lemma="δέσμιος" x-strong="G11980" x-morph="Gr,N,....AMS"\w*
+\w αὐτοῦ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMS"\w*,
+\w ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w συγκακοπάθησον|lemma="συγκακοπαθέω" x-strong="G47770" x-morph="Gr,V,MAA2..S"\w*
+\w τῷ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DNS"\w*
+\w εὐαγγελίῳ|lemma="εὐαγγέλιον" x-strong="G20980" x-morph="Gr,N,....DNS"\w*,
+\w κατὰ|lemma="κατά" x-strong="G25960" x-morph="Gr,P,......."\w*
+\w δύναμιν|lemma="δύναμις" x-strong="G14110" x-morph="Gr,N,....AFS"\w*
+˚\w Θεοῦ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....GMS"\w*,
+
+\v 9
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....GMS"\w*
+\w σώσαντος|lemma="σῴζω" x-strong="G49820" x-morph="Gr,V,PAA.GMS"\w*
+\w ἡμᾶς|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.P"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w καλέσαντος|lemma="καλέω" x-strong="G25640" x-morph="Gr,V,PAA.GMS"\w*
+\w κλήσει|lemma="κλῆσις" x-strong="G28210" x-morph="Gr,N,....DFS"\w*
+\w ἁγίᾳ|lemma="ἅγιος" x-strong="G00400" x-morph="Gr,A,....DFS"\w*,
+\w οὐ|lemma="οὐ" x-strong="G37560" x-morph="Gr,C,......."\w*
+\w κατὰ|lemma="κατά" x-strong="G25960" x-morph="Gr,P,......."\w*
+\w τὰ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....ANP"\w*
+\w ἔργα|lemma="ἔργον" x-strong="G20410" x-morph="Gr,N,....ANP"\w*
+\w ἡμῶν|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.P"\w*,
+\w ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w κατὰ|lemma="κατά" x-strong="G25960" x-morph="Gr,P,......."\w*
+\w ἰδίαν|lemma="ἴδιος" x-strong="G23980" x-morph="Gr,E,....AFS"\w*
+\w πρόθεσιν|lemma="πρόθεσις" x-strong="G42860" x-morph="Gr,N,....AFS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w χάριν|lemma="χάρις" x-strong="G54850" x-morph="Gr,N,....AFS"\w*,
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....AFS"\w*
+\w δοθεῖσαν|lemma="δίδωμι" x-strong="G13250" x-morph="Gr,V,PAP.AFS"\w*
+\w ἡμῖν|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.P"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+˚\w Χριστῷ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....DMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....DMS"\w*
+\w πρὸ|lemma="πρό" x-strong="G42530" x-morph="Gr,P,......."\w*
+\w χρόνων|lemma="χρόνος" x-strong="G55500" x-morph="Gr,N,....GMP"\w*
+\w αἰωνίων|lemma="αἰώνιος" x-strong="G01660" x-morph="Gr,A,....GMP"\w*,
+
+\v 10
+\w φανερωθεῖσαν|lemma="φανερόω" x-strong="G53190" x-morph="Gr,V,PAP.AFS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w νῦν|lemma="νῦν" x-strong="G35680" x-morph="Gr,D,......."\w*,
+\w διὰ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFS"\w*
+\w ἐπιφανείας|lemma="ἐπιφάνεια" x-strong="G20150" x-morph="Gr,N,....GFS"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+\w Σωτῆρος|lemma="σωτήρ" x-strong="G49900" x-morph="Gr,N,....GMS"\w*
+\w ἡμῶν|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.P"\w*,
+˚\w Χριστοῦ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....GMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....GMS"\w*,
+\w καταργήσαντος|lemma="καταργέω" x-strong="G26730" x-morph="Gr,V,PAA.GMS"\w*
+\w μὲν|lemma="μέν" x-strong="G33030" x-morph="Gr,C,......."\w*
+\w τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w θάνατον|lemma="θάνατος" x-strong="G22880" x-morph="Gr,N,....AMS"\w*,
+\w φωτίσαντος|lemma="φωτίζω" x-strong="G54610" x-morph="Gr,V,PAA.GMS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w ζωὴν|lemma="ζωή" x-strong="G22220" x-morph="Gr,N,....AFS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀφθαρσίαν|lemma="ἀφθαρσία" x-strong="G08610" x-morph="Gr,N,....AFS"\w*
+\w διὰ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GNS"\w*
+\w εὐαγγελίου|lemma="εὐαγγέλιον" x-strong="G20980" x-morph="Gr,N,....GNS"\w*,
+
+\v 11
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w ὃ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....ANS"\w*
+\w ἐτέθην|lemma="τίθημι" x-strong="G50870" x-morph="Gr,V,IAP1..S"\w*
+\w ἐγὼ|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1N.S"\w*
+\w κῆρυξ|lemma="κῆρυξ" x-strong="G27830" x-morph="Gr,N,....NMS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀπόστολος|lemma="ἀπόστολος" x-strong="G06520" x-morph="Gr,N,....NMS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w διδάσκαλος|lemma="διδάσκαλος" x-strong="G13200" x-morph="Gr,N,....NMS"\w*.
+
+\v 12
+\w Διʼ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w ἣν|lemma="ὅς" x-strong="G37390" x-morph="Gr,E,....AFS"\w*
+\w αἰτίαν|lemma="αἰτία" x-strong="G01560" x-morph="Gr,N,....AFS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w ταῦτα|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....ANP"\w*
+\w πάσχω|lemma="πάσχω" x-strong="G39580" x-morph="Gr,V,IPA1..S"\w*,
+\w ἀλλʼ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w οὐκ|lemma="οὐ" x-strong="G37560" x-morph="Gr,D,......."\w*
+\w ἐπαισχύνομαι|lemma="ἐπαισχύνομαι" x-strong="G18700" x-morph="Gr,V,IPM1..S"\w*,
+\w οἶδα|lemma="εἴδω" x-strong="G14920" x-morph="Gr,V,IEA1..S"\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w ᾧ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....DMS"\w*
+\w πεπίστευκα|lemma="πιστεύω" x-strong="G41000" x-morph="Gr,V,IEA1..S"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w πέπεισμαι|lemma="πείθω" x-strong="G39820" x-morph="Gr,V,IEP1..S"\w*
+\w ὅτι|lemma="ὅτι" x-strong="G37540" x-morph="Gr,C,......."\w*
+\w δυνατός|lemma="δυνατός" x-strong="G14150" x-morph="Gr,S,....NMS"\w*
+\w ἐστιν|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IPA3..S"\w*,
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w παραθήκην|lemma="παραθήκη" x-strong="G38660" x-morph="Gr,N,....AFS"\w*
+\w μου|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*
+\w φυλάξαι|lemma="φυλάσσω" x-strong="G54420" x-morph="Gr,V,NAA...."\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w ἐκείνην|lemma="ἐκεῖνος" x-strong="G15650" x-morph="Gr,E,....AFS"\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w ἡμέραν|lemma="ἡμέρα" x-strong="G22500" x-morph="Gr,N,....AFS"\w*.
+
+\v 13
+\w Ὑποτύπωσιν|lemma="ὑποτύπωσις" x-strong="G52960" x-morph="Gr,N,....AFS"\w*
+\w ἔχε|lemma="ἔχω" x-strong="G21920" x-morph="Gr,V,MPA2..S"\w*
+\w ὑγιαινόντων|lemma="ὑγιαίνω" x-strong="G51980" x-morph="Gr,V,PPA.GMP"\w*
+\w λόγων|lemma="λόγος" x-strong="G30560" x-morph="Gr,N,....GMP"\w*,
+\w ὧν|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....GMP"\w*
+\w παρʼ|lemma="παρά" x-strong="G38440" x-morph="Gr,P,......."\w*
+\w ἐμοῦ|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*
+\w ἤκουσας|lemma="ἀκούω" x-strong="G01910" x-morph="Gr,V,IAA2..S"\w*,
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w πίστει|lemma="πίστις" x-strong="G41020" x-morph="Gr,N,....DFS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀγάπῃ|lemma="ἀγάπη" x-strong="G00260" x-morph="Gr,N,....DFS"\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....DFS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+˚\w Χριστῷ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....DMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....DMS"\w*.
+
+\v 14
+\w Τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w καλὴν|lemma="καλός" x-strong="G25700" x-morph="Gr,A,....AFS"\w*
+\w παραθήκην|lemma="παραθήκη" x-strong="G38660" x-morph="Gr,N,....AFS"\w*
+\w φύλαξον|lemma="φυλάσσω" x-strong="G54420" x-morph="Gr,V,MAA2..S"\w*,
+\w διὰ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+˚\w Πνεύματος|lemma="πνεῦμα" x-strong="G41510" x-morph="Gr,N,....GNS"\w*
+\w Ἁγίου|lemma="ἅγιος" x-strong="G00400" x-morph="Gr,A,....GNS"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....GNS"\w*
+\w ἐνοικοῦντος|lemma="ἐνοικέω" x-strong="G17740" x-morph="Gr,V,PPA.GNS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w ἡμῖν|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.P"\w*.
+
+\p 
+\v 15
+\w Οἶδας|lemma="εἴδω" x-strong="G14920" x-morph="Gr,V,IEA2..S"\w*
+\w τοῦτο|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....ANS"\w*,
+\w ὅτι|lemma="ὅτι" x-strong="G37540" x-morph="Gr,C,......."\w*
+\w ἀπεστράφησάν|lemma="ἀποστρέφω" x-strong="G06540" x-morph="Gr,V,IAP3..P"\w*
+\w με|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*
+\w πάντες|lemma="πᾶς" x-strong="G39560" x-morph="Gr,E,....NMP"\w*
+\w οἱ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....NMP"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w Ἀσίᾳ|lemma="Ἀσία" x-strong="G07730" x-morph="Gr,N,....DFS"\w*,
+\w ὧν|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....GMP"\w*
+\w ἐστιν|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IPA3..S"\w*
+\w Φύγελος|lemma="Φύγελος" x-strong="G54360" x-morph="Gr,N,....NMS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w Ἑρμογένης|lemma="Ἑρμογένης" x-strong="G20610" x-morph="Gr,N,....NMS"\w*.
+
+\v 16
+\w Δῴη|lemma="δίδωμι" x-strong="G13250" x-morph="Gr,V,OAA3..S"\w*
+\w ἔλεος|lemma="ἔλεος" x-strong="G16560" x-morph="Gr,N,....ANS"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Κύριος|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*
+\w τῷ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DMS"\w*
+\w Ὀνησιφόρου|lemma="Ὀνησίφορος" x-strong="G36830" x-morph="Gr,N,....GMS"\w*
+\w οἴκῳ|lemma="οἶκος" x-strong="G36240" x-morph="Gr,N,....DMS"\w*,
+\w ὅτι|lemma="ὅτι" x-strong="G37540" x-morph="Gr,C,......."\w*
+\w πολλάκις|lemma="πολλάκις" x-strong="G41780" x-morph="Gr,D,......."\w*
+\w με|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*
+\w ἀνέψυξεν|lemma="ἀναψύχω" x-strong="G04040" x-morph="Gr,V,IAA3..S"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w ἅλυσίν|lemma="ἅλυσις" x-strong="G02540" x-morph="Gr,N,....AFS"\w*
+\w μου|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*
+\w οὐκ|lemma="οὐ" x-strong="G37560" x-morph="Gr,C,......."\w*
+\w ἐπαισχύνθη|lemma="ἐπαισχύνομαι" x-strong="G18700" x-morph="Gr,V,IAP3..S"\w*,
+
+\v 17
+\w ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w γενόμενος|lemma="γίνομαι" x-strong="G10960" x-morph="Gr,V,PAM.NMS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w Ῥώμῃ|lemma="Ῥώμη" x-strong="G45160" x-morph="Gr,N,....DFS"\w*,
+\w σπουδαίως|lemma="σπουδαίως" x-strong="G47090" x-morph="Gr,D,......."\w*
+\w ἐζήτησέν|lemma="ζητέω" x-strong="G22120" x-morph="Gr,V,IAA3..S"\w*
+\w με|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w εὗρεν|lemma="εὑρίσκω" x-strong="G21470" x-morph="Gr,V,IAA3..S"\w*
+
+\v 18
+(\w δῴη|lemma="δίδωμι" x-strong="G13250" x-morph="Gr,V,OAA3..S"\w*
+\w αὐτῷ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3DMS"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Κύριος|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*,
+\w εὑρεῖν|lemma="εὑρίσκω" x-strong="G21470" x-morph="Gr,V,NAA...."\w*
+\w ἔλεος|lemma="ἔλεος" x-strong="G16560" x-morph="Gr,N,....ANS"\w*
+\w παρὰ|lemma="παρά" x-strong="G38440" x-morph="Gr,P,......."\w*
+˚\w Κυρίου|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....GMS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w ἐκείνῃ|lemma="ἐκεῖνος" x-strong="G15650" x-morph="Gr,E,....DFS"\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w ἡμέρᾳ|lemma="ἡμέρα" x-strong="G22500" x-morph="Gr,N,....DFS"\w*),
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ὅσα|lemma="ὅσος" x-strong="G37450" x-morph="Gr,R,....ANP"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w Ἐφέσῳ|lemma="Ἔφεσος" x-strong="G21810" x-morph="Gr,N,....DFS"\w*
+\w διηκόνησεν|lemma="διακονέω" x-strong="G12470" x-morph="Gr,V,IAA3..S"\w*,
+\w βέλτιον|lemma="βέλτιον" x-strong="G09570" x-morph="Gr,D,......."\w*
+\w σὺ|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2N.S"\w*
+\w γινώσκεις|lemma="γινώσκω" x-strong="G10970" x-morph="Gr,V,IPA2..S"\w*.
+
+\c 2
+
+\p 
+\v 1
+\w Σὺ|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2N.S"\w*
+\w οὖν|lemma="οὖν" x-strong="G37670" x-morph="Gr,C,......."\w*,
+\w τέκνον|lemma="τέκνον" x-strong="G50430" x-morph="Gr,N,....VNS"\w*
+\w μου|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*,
+\w ἐνδυναμοῦ|lemma="ἐνδυναμόω" x-strong="G17430" x-morph="Gr,V,MPP2..S"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w χάριτι|lemma="χάρις" x-strong="G54850" x-morph="Gr,N,....DFS"\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....DFS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+˚\w Χριστῷ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....DMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....DMS"\w*.
+
+\v 2
+\w Καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἃ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....ANP"\w*
+\w ἤκουσας|lemma="ἀκούω" x-strong="G01910" x-morph="Gr,V,IAA2..S"\w*
+\w παρʼ|lemma="παρά" x-strong="G38440" x-morph="Gr,P,......."\w*
+\w ἐμοῦ|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*
+\w διὰ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w πολλῶν|lemma="πολλός" x-strong="G41830" x-morph="Gr,A,....GMP"\w*
+\w μαρτύρων|lemma="μάρτυρος" x-strong="G31440" x-morph="Gr,N,....GMP"\w*,
+\w ταῦτα|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....ANP"\w*
+\w παράθου|lemma="παρατίθημι" x-strong="G39080" x-morph="Gr,V,MAM2..S"\w*
+\w πιστοῖς|lemma="πιστός" x-strong="G41030" x-morph="Gr,A,....DMP"\w*
+\w ἀνθρώποις|lemma="ἄνθρωπος" x-strong="G04440" x-morph="Gr,N,....DMP"\w*,
+\w οἵτινες|lemma="ὅστις" x-strong="G37480" x-morph="Gr,R,....NMP"\w*
+\w ἱκανοὶ|lemma="ἱκανός" x-strong="G24250" x-morph="Gr,S,....NMP"\w*
+\w ἔσονται|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IFM3..P"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w ἑτέρους|lemma="ἕτερος" x-strong="G20870" x-morph="Gr,R,....AMP"\w*
+\w διδάξαι|lemma="διδάσκω" x-strong="G13210" x-morph="Gr,V,NAA...."\w*.
+
+\v 3
+\w Συγκακοπάθησον|lemma="συγκακοπαθέω" x-strong="G47770" x-morph="Gr,V,MAA2..S"\w*
+\w ὡς|lemma="ὡς" x-strong="G56130" x-morph="Gr,C,......."\w*
+\w καλὸς|lemma="καλός" x-strong="G25700" x-morph="Gr,A,....NMS"\w*
+\w στρατιώτης|lemma="στρατιώτης" x-strong="G47570" x-morph="Gr,N,....NMS"\w*
+˚\w Χριστοῦ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....GMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....GMS"\w*.
+
+\v 4
+\w Οὐδεὶς|lemma="οὐδείς" x-strong="G37620" x-morph="Gr,R,....NMS"\w*
+\w στρατευόμενος|lemma="στρατεύω" x-strong="G47540" x-morph="Gr,V,PPM.NMS"\w*
+\w ἐμπλέκεται|lemma="ἐμπλέκω" x-strong="G17070" x-morph="Gr,V,IPP3..S"\w*
+\w ταῖς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFP"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+\w βίου|lemma="βίος" x-strong="G09790" x-morph="Gr,N,....GMS"\w*
+\w πραγματείαις|lemma="πραγματεία" x-strong="G42300" x-morph="Gr,N,....DFP"\w*,
+\w ἵνα|lemma="ἵνα" x-strong="G24430" x-morph="Gr,C,......."\w*
+\w τῷ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....DMS"\w*
+\w στρατολογήσαντι|lemma="στρατολογέω" x-strong="G47580" x-morph="Gr,V,PAA.DMS"\w*
+\w ἀρέσῃ|lemma="ἀρέσκω" x-strong="G07000" x-morph="Gr,V,SAA3..S"\w*.
+
+\v 5
+\w Ἐὰν|lemma="ἐάν" x-strong="G14370" x-morph="Gr,C,......."\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w ἀθλῇ|lemma="ἀθλέω" x-strong="G01180" x-morph="Gr,V,SPA3..S"\w*
+\w τις|lemma="τὶς" x-strong="G51000" x-morph="Gr,R,....NMS"\w*,
+\w οὐ|lemma="οὐ" x-strong="G37560" x-morph="Gr,D,......."\w*
+\w στεφανοῦται|lemma="στεφανόω" x-strong="G47370" x-morph="Gr,V,IPP3..S"\w*,
+\w ἐὰν|lemma="ἐάν" x-strong="G14370" x-morph="Gr,C,......."\w*
+\w μὴ|lemma="μή" x-strong="G33610" x-morph="Gr,D,......."\w*
+\w νομίμως|lemma="νομίμως" x-strong="G35450" x-morph="Gr,D,......."\w*
+\w ἀθλήσῃ|lemma="ἀθλέω" x-strong="G01180" x-morph="Gr,V,SAA3..S"\w*.
+
+\v 6
+\w Τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w κοπιῶντα|lemma="κοπιάω" x-strong="G28720" x-morph="Gr,V,PPA.AMS"\w*
+\w γεωργὸν|lemma="γεωργός" x-strong="G10920" x-morph="Gr,N,....AMS"\w*
+\w δεῖ|lemma="δεῖ" x-strong="G12100" x-morph="Gr,V,IPA3..S"\w*
+\w πρῶτον|lemma="πρῶτον" x-strong="G44120" x-morph="Gr,D,......."\w*
+\w τῶν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMP"\w*
+\w καρπῶν|lemma="καρπός" x-strong="G25900" x-morph="Gr,N,....GMP"\w*
+\w μεταλαμβάνειν|lemma="μεταλαμβάνω" x-strong="G33350" x-morph="Gr,V,NPA...."\w*.
+
+\v 7
+\w Νόει|lemma="νοέω" x-strong="G35390" x-morph="Gr,V,MPA2..S"\w*
+\w ὃ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....ANS"\w*
+\w λέγω|lemma="λέγω" x-strong="G30040" x-morph="Gr,V,IPA1..S"\w*,
+\w δώσει|lemma="δίδωμι" x-strong="G13250" x-morph="Gr,V,IFA3..S"\w*
+\w γάρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w σοι|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2D.S"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Κύριος|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*
+\w σύνεσιν|lemma="σύνεσις" x-strong="G49070" x-morph="Gr,N,....AFS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w πᾶσιν|lemma="πᾶς" x-strong="G39560" x-morph="Gr,S,....DNP"\w*.
+
+\p 
+\v 8
+\w Μνημόνευε|lemma="μνημονεύω" x-strong="G34210" x-morph="Gr,V,MPA2..S"\w*
+˚\w Ἰησοῦν|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....AMS"\w*
+˚\w Χριστὸν|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....AMS"\w*,
+\w ἐγηγερμένον|lemma="ἐγείρω" x-strong="G14530" x-morph="Gr,V,PEP.AMS"\w*
+\w ἐκ|lemma="ἐκ" x-strong="G15370" x-morph="Gr,P,......."\w*
+\w νεκρῶν|lemma="νεκρός" x-strong="G34980" x-morph="Gr,S,....GMP"\w*,
+\w ἐκ|lemma="ἐκ" x-strong="G15370" x-morph="Gr,P,......."\w*
+\w σπέρματος|lemma="σπέρμα" x-strong="G46900" x-morph="Gr,N,....GNS"\w*
+\w Δαυίδ|lemma="Δαυίδ" x-strong="G11380" x-morph="Gr,N,....GMS"\w*,
+\w κατὰ|lemma="κατά" x-strong="G25960" x-morph="Gr,P,......."\w*
+\w τὸ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....ANS"\w*
+\w εὐαγγέλιόν|lemma="εὐαγγέλιον" x-strong="G20980" x-morph="Gr,N,....ANS"\w*
+\w μου|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*,
+
+\v 9
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w ᾧ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....DNS"\w*
+\w κακοπαθῶ|lemma="κακοπαθέω" x-strong="G25530" x-morph="Gr,V,IPA1..S"\w*
+\w μέχρι|lemma="μέχρι" x-strong="G33600" x-morph="Gr,P,......."\w*
+\w δεσμῶν|lemma="δεσμός" x-strong="G11990" x-morph="Gr,N,....GMP"\w*
+\w ὡς|lemma="ὡς" x-strong="G56130" x-morph="Gr,C,......."\w*
+\w κακοῦργος|lemma="κακοῦργος" x-strong="G25570" x-morph="Gr,S,....NMS"\w*.
+\w Ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w λόγος|lemma="λόγος" x-strong="G30560" x-morph="Gr,N,....NMS"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+˚\w Θεοῦ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....GMS"\w*
+\w οὐ|lemma="οὐ" x-strong="G37560" x-morph="Gr,D,......."\w*
+\w δέδεται|lemma="δέω" x-strong="G12100" x-morph="Gr,V,IEP3..S"\w*!
+
+\v 10
+\w Διὰ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w τοῦτο|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....ANS"\w*,
+\w πάντα|lemma="πᾶς" x-strong="G39560" x-morph="Gr,S,....ANP"\w*
+\w ὑπομένω|lemma="ὑπομένω" x-strong="G52780" x-morph="Gr,V,IPA1..S"\w*
+\w διὰ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w τοὺς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMP"\w*
+\w ἐκλεκτούς|lemma="ἐκλεκτός" x-strong="G15880" x-morph="Gr,S,....AMP"\w*,
+\w ἵνα|lemma="ἵνα" x-strong="G24430" x-morph="Gr,C,......."\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w αὐτοὶ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3NMP"\w*
+\w σωτηρίας|lemma="σωτηρία" x-strong="G49910" x-morph="Gr,N,....GFS"\w*
+\w τύχωσιν|lemma="τυγχάνω" x-strong="G51770" x-morph="Gr,V,SAA3..P"\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....GFS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+˚\w Χριστῷ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....DMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....DMS"\w*
+\w μετὰ|lemma="μετά" x-strong="G33260" x-morph="Gr,P,......."\w*
+\w δόξης|lemma="δόξα" x-strong="G13910" x-morph="Gr,N,....GFS"\w*
+\w αἰωνίου|lemma="αἰώνιος" x-strong="G01660" x-morph="Gr,A,....GFS"\w*.
+
+\v 11
+\w Πιστὸς|lemma="πιστός" x-strong="G41030" x-morph="Gr,S,....NMS"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w λόγος|lemma="λόγος" x-strong="G30560" x-morph="Gr,N,....NMS"\w*:
+“\w Εἰ|lemma="εἰ" x-strong="G14870" x-morph="Gr,C,......."\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w συναπεθάνομεν|lemma="συναποθνῄσκω" x-strong="G48800" x-morph="Gr,V,IAA1..P"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w συζήσομεν|lemma="συζάω" x-strong="G48000" x-morph="Gr,V,IFA1..P"\w*·
+
+\v 12
+\w εἰ|lemma="εἰ" x-strong="G14870" x-morph="Gr,C,......."\w*
+\w ὑπομένομεν|lemma="ὑπομένω" x-strong="G52780" x-morph="Gr,V,IPA1..P"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w συμβασιλεύσομεν|lemma="συμβασιλεύω" x-strong="G48210" x-morph="Gr,V,IFA1..P"\w*·
+\w εἰ|lemma="εἰ" x-strong="G14870" x-morph="Gr,C,......."\w*
+\w ἀρνησόμεθα|lemma="ἀρνέομαι" x-strong="G07200" x-morph="Gr,V,IFM1..P"\w*,
+\w κἀκεῖνος|lemma="κἀκεῖνος" x-strong="G25480" x-morph="Gr,R,....NMS"\w*
+\w ἀρνήσεται|lemma="ἀρνέομαι" x-strong="G07200" x-morph="Gr,V,IFM3..S"\w*
+\w ἡμᾶς|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.P"\w*·
+
+\v 13
+\w εἰ|lemma="εἰ" x-strong="G14870" x-morph="Gr,C,......."\w*
+\w ἀπιστοῦμεν|lemma="ἀπιστέω" x-strong="G05690" x-morph="Gr,V,IPA1..P"\w*,
+\w ἐκεῖνος|lemma="ἐκεῖνος" x-strong="G15650" x-morph="Gr,R,....NMS"\w*
+\w πιστὸς|lemma="πιστός" x-strong="G41030" x-morph="Gr,S,....NMS"\w*
+\w μένει|lemma="μένω" x-strong="G33060" x-morph="Gr,V,IPA3..S"\w*·
+\w ἀρνήσασθαι|lemma="ἀρνέομαι" x-strong="G07200" x-morph="Gr,V,NAM...."\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w ἑαυτὸν|lemma="ἑαυτοῦ" x-strong="G14380" x-morph="Gr,R,...3AMS"\w*
+\w οὐ|lemma="οὐ" x-strong="G37560" x-morph="Gr,D,......."\w*
+\w δύναται|lemma="δύναμαι" x-strong="G14100" x-morph="Gr,V,IPM3..S"\w*.”
+
+\p 
+\v 14
+\w Ταῦτα|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....ANP"\w*
+\w ὑπομίμνῃσκε|lemma="ὑπομιμνῄσκω" x-strong="G52790" x-morph="Gr,V,MPA2..S"\w*,
+\w διαμαρτυρόμενος|lemma="διαμαρτύρομαι" x-strong="G12630" x-morph="Gr,V,PPM.NMS"\w*
+\w ἐνώπιον|lemma="ἐνώπιον" x-strong="G17990" x-morph="Gr,P,......."\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+˚\w Θεοῦ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....GMS"\w*,
+\w μὴ|lemma="μή" x-strong="G33610" x-morph="Gr,D,......."\w*
+\w λογομαχεῖν|lemma="λογομαχέω" x-strong="G30540" x-morph="Gr,V,NPA...."\w*
+\w ἐπʼ|lemma="ἐπί" x-strong="G19090" x-morph="Gr,P,......."\w*
+\w οὐδὲν|lemma="οὐδείς" x-strong="G37620" x-morph="Gr,R,....ANS"\w*
+\w χρήσιμον|lemma="χρήσιμος" x-strong="G55390" x-morph="Gr,S,....ANS"\w*,
+\w ἐπὶ|lemma="ἐπί" x-strong="G19090" x-morph="Gr,P,......."\w*
+\w καταστροφῇ|lemma="καταστροφή" x-strong="G26920" x-morph="Gr,N,....DFS"\w*
+\w τῶν|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....GMP"\w*
+\w ἀκουόντων|lemma="ἀκούω" x-strong="G01910" x-morph="Gr,V,PPA.GMP"\w*.
+
+\v 15
+\w Σπούδασον|lemma="σπουδάζω" x-strong="G47040" x-morph="Gr,V,MAA2..S"\w*
+\w σεαυτὸν|lemma="σεαυτοῦ" x-strong="G45720" x-morph="Gr,R,...2AMS"\w*
+\w δόκιμον|lemma="δόκιμος" x-strong="G13840" x-morph="Gr,S,....AMS"\w*
+\w παραστῆσαι|lemma="παριστάω" x-strong="G39360" x-morph="Gr,V,NAA...."\w*
+\w τῷ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DMS"\w*
+˚\w Θεῷ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....DMS"\w*,
+\w ἐργάτην|lemma="ἐργάτης" x-strong="G20400" x-morph="Gr,N,....AMS"\w*
+\w ἀνεπαίσχυντον|lemma="ἀνεπαίσχυντος" x-strong="G04220" x-morph="Gr,A,....AMS"\w*,
+\w ὀρθοτομοῦντα|lemma="ὀρθοτομέω" x-strong="G37180" x-morph="Gr,V,PPA.AMS"\w*
+\w τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w λόγον|lemma="λόγος" x-strong="G30560" x-morph="Gr,N,....AMS"\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFS"\w*
+\w ἀληθείας|lemma="ἀλήθεια" x-strong="G02250" x-morph="Gr,N,....GFS"\w*.
+
+\v 16
+\w Τὰς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFP"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w βεβήλους|lemma="βέβηλος" x-strong="G09520" x-morph="Gr,A,....AFP"\w*
+\w κενοφωνίας|lemma="κενοφωνία" x-strong="G27570" x-morph="Gr,N,....AFP"\w*
+\w περιΐστασο|lemma="περιίστημι" x-strong="G40260" x-morph="Gr,V,MPM2..S"\w*,
+\w ἐπὶ|lemma="ἐπί" x-strong="G19090" x-morph="Gr,P,......."\w*
+\w πλεῖον|lemma="πλείων" x-strong="G41190" x-morph="Gr,S,....ANS"\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w προκόψουσιν|lemma="προκόπτω" x-strong="G42980" x-morph="Gr,V,IFA3..P"\w*
+\w ἀσεβείας|lemma="ἀσέβεια" x-strong="G07630" x-morph="Gr,N,....GFS"\w*,
+
+\v 17
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w λόγος|lemma="λόγος" x-strong="G30560" x-morph="Gr,N,....NMS"\w*
+\w αὐτῶν|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMP"\w*
+\w ὡς|lemma="ὡς" x-strong="G56130" x-morph="Gr,C,......."\w*
+\w γάγγραινα|lemma="γάγγραινα" x-strong="G10440" x-morph="Gr,N,....NFS"\w*
+\w νομὴν|lemma="νομή" x-strong="G35420" x-morph="Gr,N,....AFS"\w*
+\w ἕξει|lemma="ἔχω" x-strong="G21920" x-morph="Gr,V,IFA3..S"\w*·
+\w ὧν|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....GMP"\w*
+\w ἐστιν|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IPA3..S"\w*
+\w Ὑμέναιος|lemma="Ὑμέναιος" x-strong="G52110" x-morph="Gr,N,....NMS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w Φίλητος|lemma="Φίλητος" x-strong="G53720" x-morph="Gr,N,....NMS"\w*,
+
+\v 18
+\w οἵτινες|lemma="ὅστις" x-strong="G37480" x-morph="Gr,R,....NMP"\w*
+\w περὶ|lemma="περί" x-strong="G40120" x-morph="Gr,P,......."\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w ἀλήθειαν|lemma="ἀλήθεια" x-strong="G02250" x-morph="Gr,N,....AFS"\w*
+\w ἠστόχησαν|lemma="ἀστοχέω" x-strong="G07950" x-morph="Gr,V,IAA3..P"\w*,
+\w λέγοντες|lemma="λέγω" x-strong="G30040" x-morph="Gr,V,PPA.NMP"\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w ἀνάστασιν|lemma="ἀνάστασις" x-strong="G03860" x-morph="Gr,N,....AFS"\w*
+\w ἤδη|lemma="ἤδη" x-strong="G22350" x-morph="Gr,D,......."\w*
+\w γεγονέναι|lemma="γίνομαι" x-strong="G10960" x-morph="Gr,V,NEA...."\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀνατρέπουσιν|lemma="ἀνατρέπω" x-strong="G03960" x-morph="Gr,V,IPA3..P"\w*
+\w τήν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w τινων|lemma="τὶς" x-strong="G51000" x-morph="Gr,R,....GMP"\w*
+\w πίστιν|lemma="πίστις" x-strong="G41020" x-morph="Gr,N,....AFS"\w*.
+
+\v 19
+\w Ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w μέντοι|lemma="μέντοι" x-strong="G33050" x-morph="Gr,C,......."\w*
+\w στερεὸς|lemma="στερεός" x-strong="G47310" x-morph="Gr,A,....NMS"\w*
+\w θεμέλιος|lemma="θεμέλιος" x-strong="G23100" x-morph="Gr,N,....NMS"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+˚\w Θεοῦ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....GMS"\w*
+\w ἕστηκεν|lemma="ἵστημι" x-strong="G24760" x-morph="Gr,V,IEA3..S"\w*,
+\w ἔχων|lemma="ἔχω" x-strong="G21920" x-morph="Gr,V,PPA.NMS"\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w σφραγῖδα|lemma="σφραγίς" x-strong="G49730" x-morph="Gr,N,....AFS"\w*
+\w ταύτην|lemma="οὗτος" x-strong="G37780" x-morph="Gr,E,....AFS"\w*:
+“\w Ἔγνω|lemma="γινώσκω" x-strong="G10970" x-morph="Gr,V,IAA3..S"\w*
+˚\w Κύριος|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*
+\w τοὺς|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....AMP"\w*
+\w ὄντας|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,PPA.AMP"\w*
+\w αὐτοῦ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMS"\w*”,
+\w καί|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*,
+“\w Ἀποστήτω|lemma="ἀφίστημι" x-strong="G08680" x-morph="Gr,V,MAA3..S"\w*
+\w ἀπὸ|lemma="ἀπό" x-strong="G05750" x-morph="Gr,P,......."\w*
+\w ἀδικίας|lemma="ἀδικία" x-strong="G00930" x-morph="Gr,N,....GFS"\w*
+\w πᾶς|lemma="πᾶς" x-strong="G39560" x-morph="Gr,S,....NMS"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....NMS"\w*
+\w ὀνομάζων|lemma="ὀνομάζω" x-strong="G36870" x-morph="Gr,V,PPA.NMS"\w*
+\w τὸ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....ANS"\w*
+\w ὄνομα|lemma="ὄνομα" x-strong="G36860" x-morph="Gr,N,....ANS"\w*
+˚\w Κυρίου|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....GMS"\w*.”
+
+\p 
+\v 20
+\w Ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w μεγάλῃ|lemma="μεγάλος" x-strong="G31730" x-morph="Gr,A,....DFS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w οἰκίᾳ|lemma="οἰκία" x-strong="G36140" x-morph="Gr,N,....DFS"\w*,
+\w οὐκ|lemma="οὐ" x-strong="G37560" x-morph="Gr,C,......."\w*
+\w ἔστιν|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IPA3..S"\w*
+\w μόνον|lemma="μόνον" x-strong="G34400" x-morph="Gr,D,......."\w*
+\w σκεύη|lemma="σκεῦος" x-strong="G46320" x-morph="Gr,N,....NNP"\w*
+\w χρυσᾶ|lemma="χρυσοῦς" x-strong="G55520" x-morph="Gr,A,....NNP"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀργυρᾶ|lemma="ἀργυροῦς" x-strong="G06930" x-morph="Gr,A,....NNP"\w*,
+\w ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w ξύλινα|lemma="ξύλινος" x-strong="G35850" x-morph="Gr,S,....NNP"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ὀστράκινα|lemma="ὀστράκινος" x-strong="G37490" x-morph="Gr,S,....NNP"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἃ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....NNP"\w*
+\w μὲν|lemma="μέν" x-strong="G33030" x-morph="Gr,C,......."\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w τιμὴν|lemma="τιμή" x-strong="G50920" x-morph="Gr,N,....AFS"\w*,
+\w ἃ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....NNP"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w ἀτιμίαν|lemma="ἀτιμία" x-strong="G08190" x-morph="Gr,N,....AFS"\w*.
+
+\v 21
+\w Ἐὰν|lemma="ἐάν" x-strong="G14370" x-morph="Gr,C,......."\w*
+\w οὖν|lemma="οὖν" x-strong="G37670" x-morph="Gr,C,......."\w*
+\w τις|lemma="τὶς" x-strong="G51000" x-morph="Gr,R,....NMS"\w*
+\w ἐκκαθάρῃ|lemma="ἐκκαθαίρω" x-strong="G15710" x-morph="Gr,V,SAA3..S"\w*
+\w ἑαυτὸν|lemma="ἑαυτοῦ" x-strong="G14380" x-morph="Gr,R,...3AMS"\w*
+\w ἀπὸ|lemma="ἀπό" x-strong="G05750" x-morph="Gr,P,......."\w*
+\w τούτων|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....GNP"\w*,
+\w ἔσται|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IFM3..S"\w*
+\w σκεῦος|lemma="σκεῦος" x-strong="G46320" x-morph="Gr,N,....NNS"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w τιμήν|lemma="τιμή" x-strong="G50920" x-morph="Gr,N,....AFS"\w*,
+\w ἡγιασμένον|lemma="ἁγιάζω" x-strong="G00370" x-morph="Gr,V,PEP.NNS"\w*
+\w εὔχρηστον|lemma="εὔχρηστος" x-strong="G21730" x-morph="Gr,S,....NNS"\w*
+\w τῷ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DMS"\w*
+\w Δεσπότῃ|lemma="δεσπότης" x-strong="G12030" x-morph="Gr,N,....DMS"\w*,
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w πᾶν|lemma="πᾶς" x-strong="G39560" x-morph="Gr,E,....ANS"\w*
+\w ἔργον|lemma="ἔργον" x-strong="G20410" x-morph="Gr,N,....ANS"\w*
+\w ἀγαθὸν|lemma="ἀγαθός" x-strong="G00180" x-morph="Gr,A,....ANS"\w*
+\w ἡτοιμασμένον|lemma="ἑτοιμάζω" x-strong="G20900" x-morph="Gr,V,PEP.NNS"\w*.
+
+\v 22
+\w Τὰς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFP"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w νεωτερικὰς|lemma="νεωτερικός" x-strong="G35120" x-morph="Gr,A,....AFP"\w*
+\w ἐπιθυμίας|lemma="ἐπιθυμία" x-strong="G19390" x-morph="Gr,N,....AFP"\w*
+\w φεῦγε|lemma="φεύγω" x-strong="G53430" x-morph="Gr,V,MPA2..S"\w*,
+\w δίωκε|lemma="διώκω" x-strong="G13770" x-morph="Gr,V,MPA2..S"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w δικαιοσύνην|lemma="δικαιοσύνη" x-strong="G13430" x-morph="Gr,N,....AFS"\w*,
+\w πίστιν|lemma="πίστις" x-strong="G41020" x-morph="Gr,N,....AFS"\w*,
+\w ἀγάπην|lemma="ἀγάπη" x-strong="G00260" x-morph="Gr,N,....AFS"\w*,
+\w εἰρήνην|lemma="εἰρήνη" x-strong="G15150" x-morph="Gr,N,....AFS"\w*,
+\w μετὰ|lemma="μετά" x-strong="G33260" x-morph="Gr,P,......."\w*
+\w τῶν|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....GMP"\w*
+\w ἐπικαλουμένων|lemma="ἐπικαλέω" x-strong="G19410" x-morph="Gr,V,PPM.GMP"\w*
+\w τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+˚\w Κύριον|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....AMS"\w*
+\w ἐκ|lemma="ἐκ" x-strong="G15370" x-morph="Gr,P,......."\w*
+\w καθαρᾶς|lemma="καθαρός" x-strong="G25130" x-morph="Gr,A,....GFS"\w*
+\w καρδίας|lemma="καρδία" x-strong="G25880" x-morph="Gr,N,....GFS"\w*.
+
+\v 23
+\w Τὰς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFP"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w μωρὰς|lemma="μωρός" x-strong="G34740" x-morph="Gr,A,....AFP"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀπαιδεύτους|lemma="ἀπαίδευτος" x-strong="G05210" x-morph="Gr,A,....AFP"\w*
+\w ζητήσεις|lemma="ζήτησις" x-strong="G22140" x-morph="Gr,N,....AFP"\w*
+\w παραιτοῦ|lemma="παραιτέομαι" x-strong="G38680" x-morph="Gr,V,MPM2..S"\w*,
+\w εἰδὼς|lemma="εἴδω" x-strong="G14920" x-morph="Gr,V,PEA.NMS"\w*
+\w ὅτι|lemma="ὅτι" x-strong="G37540" x-morph="Gr,C,......."\w*
+\w γεννῶσι|lemma="γεννάω" x-strong="G10800" x-morph="Gr,V,IPA3..P"\w*
+\w μάχας|lemma="μάχη" x-strong="G31630" x-morph="Gr,N,....AFP"\w*.
+
+\v 24
+\w Δοῦλον|lemma="δοῦλος" x-strong="G14010" x-morph="Gr,N,....AMS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+˚\w Κυρίου|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....GMS"\w*
+\w οὐ|lemma="οὐ" x-strong="G37560" x-morph="Gr,C,......."\w*
+\w δεῖ|lemma="δεῖ" x-strong="G12100" x-morph="Gr,V,IPA3..S"\w*
+\w μάχεσθαι|lemma="μάχομαι" x-strong="G31640" x-morph="Gr,V,NPM...."\w*,
+\w ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w ἤπιον|lemma="ἤπιος" x-strong="G22610" x-morph="Gr,S,....AMS"\w*
+\w εἶναι|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,NPA...."\w*
+\w πρὸς|lemma="πρός" x-strong="G43140" x-morph="Gr,P,......."\w*
+\w πάντας|lemma="πᾶς" x-strong="G39560" x-morph="Gr,S,....AMP"\w*,
+\w διδακτικόν|lemma="διδακτικός" x-strong="G13170" x-morph="Gr,S,....AMS"\w*,
+\w ἀνεξίκακον|lemma="ἀνεξίκακος" x-strong="G04200" x-morph="Gr,S,....AMS"\w*,
+
+\v 25
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w πραΰτητι|lemma="πραΰτης" x-strong="G42400" x-morph="Gr,N,....DFS"\w*
+\w παιδεύοντα|lemma="παιδεύω" x-strong="G38110" x-morph="Gr,V,PPA.AMS"\w*
+\w τοὺς|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....AMP"\w*
+\w ἀντιδιατιθεμένους|lemma="ἀντιδιατίθημι" x-strong="G04750" x-morph="Gr,V,PPM.AMP"\w*,
+\w μήποτε|lemma="μήποτε" x-strong="G33790" x-morph="Gr,D,......."\w*
+\w δῴη|lemma="δίδωμι" x-strong="G13250" x-morph="Gr,V,OAA3..S"\w*
+\w αὐτοῖς|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3DMP"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Θεὸς|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....NMS"\w*
+\w μετάνοιαν|lemma="μετάνοια" x-strong="G33410" x-morph="Gr,N,....AFS"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w ἐπίγνωσιν|lemma="ἐπίγνωσις" x-strong="G19220" x-morph="Gr,N,....AFS"\w*
+\w ἀληθείας|lemma="ἀλήθεια" x-strong="G02250" x-morph="Gr,N,....GFS"\w*,
+
+\v 26
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀνανήψωσιν|lemma="ἀνανήφω" x-strong="G03660" x-morph="Gr,V,SAA3..P"\w*
+\w ἐκ|lemma="ἐκ" x-strong="G15370" x-morph="Gr,P,......."\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFS"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+\w διαβόλου|lemma="διάβολος" x-strong="G12280" x-morph="Gr,S,....GMS"\w*
+\w παγίδος|lemma="παγίς" x-strong="G38030" x-morph="Gr,N,....GFS"\w*,
+\w ἐζωγρημένοι|lemma="ζωγρέω" x-strong="G22210" x-morph="Gr,V,PEP.NMP"\w*
+\w ὑπʼ|lemma="ὑπό" x-strong="G52590" x-morph="Gr,P,......."\w*
+\w αὐτοῦ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMS"\w*,
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w τὸ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....ANS"\w*
+\w ἐκείνου|lemma="ἐκεῖνος" x-strong="G15650" x-morph="Gr,R,....GMS"\w*
+\w θέλημα|lemma="θέλημα" x-strong="G23070" x-morph="Gr,N,....ANS"\w*.
+
+\c 3
+
+\p 
+\v 1
+\w Τοῦτο|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....ANS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w γίνωσκε|lemma="γινώσκω" x-strong="G10970" x-morph="Gr,V,MPA2..S"\w*,
+\w ὅτι|lemma="ὅτι" x-strong="G37540" x-morph="Gr,C,......."\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w ἐσχάταις|lemma="ἔσχατος" x-strong="G20780" x-morph="Gr,E,....DFP"\w*
+\w ἡμέραις|lemma="ἡμέρα" x-strong="G22500" x-morph="Gr,N,....DFP"\w*
+\w ἐνστήσονται|lemma="ἐνίστημι" x-strong="G17640" x-morph="Gr,V,IFM3..P"\w*
+\w καιροὶ|lemma="καιρός" x-strong="G25400" x-morph="Gr,N,....NMP"\w*
+\w χαλεποί|lemma="χαλεπός" x-strong="G54670" x-morph="Gr,A,....NMP"\w*.
+
+\v 2
+\w Ἔσονται|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IFM3..P"\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w οἱ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMP"\w*
+\w ἄνθρωποι|lemma="ἄνθρωπος" x-strong="G04440" x-morph="Gr,N,....NMP"\w*
+\w φίλαυτοι|lemma="φίλαυτος" x-strong="G53670" x-morph="Gr,S,....NMP"\w*,
+\w φιλάργυροι|lemma="φιλάργυρος" x-strong="G53660" x-morph="Gr,S,....NMP"\w*,
+\w ἀλαζόνες|lemma="ἀλαζών" x-strong="G02130" x-morph="Gr,N,....NMP"\w*,
+\w ὑπερήφανοι|lemma="ὑπερήφανος" x-strong="G52440" x-morph="Gr,S,....NMP"\w*,
+\w βλάσφημοι|lemma="βλάσφημος" x-strong="G09890" x-morph="Gr,S,....NMP"\w*,
+\w γονεῦσιν|lemma="γονεύς" x-strong="G11180" x-morph="Gr,N,....DMP"\w*
+\w ἀπειθεῖς|lemma="ἀπειθής" x-strong="G05450" x-morph="Gr,S,....NMP"\w*,
+\w ἀχάριστοι|lemma="ἀχάριστος" x-strong="G08840" x-morph="Gr,S,....NMP"\w*,
+\w ἀνόσιοι|lemma="ἀνόσιος" x-strong="G04620" x-morph="Gr,S,....NMP"\w*,
+
+\v 3
+\w ἄστοργοι|lemma="ἄστοργος" x-strong="G07940" x-morph="Gr,S,....NMP"\w*,
+\w ἄσπονδοι|lemma="ἄσπονδος" x-strong="G07860" x-morph="Gr,S,....NMP"\w*,
+\w διάβολοι|lemma="διάβολος" x-strong="G12280" x-morph="Gr,S,....NMP"\w*,
+\w ἀκρατεῖς|lemma="ἀκρατής" x-strong="G01930" x-morph="Gr,S,....NMP"\w*,
+\w ἀνήμεροι|lemma="ἀνήμερος" x-strong="G04340" x-morph="Gr,S,....NMP"\w*,
+\w ἀφιλάγαθοι|lemma="ἀφιλάγαθος" x-strong="G08650" x-morph="Gr,S,....NMP"\w*,
+
+\v 4
+\w προδόται|lemma="προδότης" x-strong="G42730" x-morph="Gr,N,....NMP"\w*,
+\w προπετεῖς|lemma="προπετής" x-strong="G43120" x-morph="Gr,S,....NMP"\w*,
+\w τετυφωμένοι|lemma="τυφόω" x-strong="G51870" x-morph="Gr,V,PEP.NMP"\w*,
+\w φιλήδονοι|lemma="φιλήδονος" x-strong="G53690" x-morph="Gr,S,....NMP"\w*
+\w μᾶλλον|lemma="μᾶλλον" x-strong="G31230" x-morph="Gr,D,......."\w*
+\w ἢ|lemma="ἤ" x-strong="G22280" x-morph="Gr,C,......."\w*
+\w φιλόθεοι|lemma="φιλόθεος" x-strong="G53770" x-morph="Gr,S,....NMP"\w*,
+
+\v 5
+\w ἔχοντες|lemma="ἔχω" x-strong="G21920" x-morph="Gr,V,PPA.NMP"\w*
+\w μόρφωσιν|lemma="μόρφωσις" x-strong="G34460" x-morph="Gr,N,....AFS"\w*
+\w εὐσεβείας|lemma="εὐσέβεια" x-strong="G21500" x-morph="Gr,N,....GFS"\w*,
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w δύναμιν|lemma="δύναμις" x-strong="G14110" x-morph="Gr,N,....AFS"\w*
+\w αὐτῆς|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GFS"\w*
+\w ἠρνημένοι|lemma="ἀρνέομαι" x-strong="G07200" x-morph="Gr,V,PEM.NMP"\w*·
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w τούτους|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....AMP"\w*
+\w ἀποτρέπου|lemma="ἀποτρέπω" x-strong="G06650" x-morph="Gr,V,MPM2..S"\w*.
+
+\v 6
+\w Ἐκ|lemma="ἐκ" x-strong="G15370" x-morph="Gr,P,......."\w*
+\w τούτων|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....GMP"\w*
+\w γάρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*,
+\w εἰσιν|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IPA3..P"\w*
+\w οἱ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....NMP"\w*
+\w ἐνδύνοντες|lemma="ἐνδύνω" x-strong="G17440" x-morph="Gr,V,PPA.NMP"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w τὰς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFP"\w*
+\w οἰκίας|lemma="οἰκία" x-strong="G36140" x-morph="Gr,N,....AFP"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w αἰχμαλωτίζοντες|lemma="αἰχμαλωτίζω" x-strong="G01630" x-morph="Gr,V,PPA.NMP"\w*
+\w γυναικάρια|lemma="γυναικάριον" x-strong="G11330" x-morph="Gr,N,....ANP"\w*,
+\w σεσωρευμένα|lemma="σωρεύω" x-strong="G49870" x-morph="Gr,V,PEP.ANP"\w*
+\w ἁμαρτίαις|lemma="ἁμαρτία" x-strong="G02660" x-morph="Gr,N,....DFP"\w*,
+\w ἀγόμενα|lemma="ἄγω" x-strong="G00710" x-morph="Gr,V,PPP.ANP"\w*
+\w ἐπιθυμίαις|lemma="ἐπιθυμία" x-strong="G19390" x-morph="Gr,N,....DFP"\w*
+\w ποικίλαις|lemma="ποικίλος" x-strong="G41640" x-morph="Gr,A,....DFP"\w*,
+
+\v 7
+\w πάντοτε|lemma="πάντοτε" x-strong="G38420" x-morph="Gr,D,......."\w*
+\w μανθάνοντα|lemma="μανθάνω" x-strong="G31290" x-morph="Gr,V,PPA.ANP"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w μηδέποτε|lemma="μηδέποτε" x-strong="G33680" x-morph="Gr,D,......."\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w ἐπίγνωσιν|lemma="ἐπίγνωσις" x-strong="G19220" x-morph="Gr,N,....AFS"\w*
+\w ἀληθείας|lemma="ἀλήθεια" x-strong="G02250" x-morph="Gr,N,....GFS"\w*
+\w ἐλθεῖν|lemma="ἔρχομαι" x-strong="G20640" x-morph="Gr,V,NAA...."\w*
+\w δυνάμενα|lemma="δύναμαι" x-strong="G14100" x-morph="Gr,V,PPM.ANP"\w*.
+
+\v 8
+\w Ὃν|lemma="ὅς" x-strong="G37390" x-morph="Gr,E,....AMS"\w*
+\w τρόπον|lemma="τρόπος" x-strong="G51580" x-morph="Gr,N,....AMS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w Ἰάννης|lemma="Ἰάννης" x-strong="G23890" x-morph="Gr,N,....NMS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w Ἰαμβρῆς|lemma="Ἰαμβρῆς" x-strong="G23870" x-morph="Gr,N,....NMS"\w*
+\w ἀντέστησαν|lemma="ἀνθίστημι" x-strong="G04360" x-morph="Gr,V,IAA3..P"\w*
+\w Μωϋσεῖ|lemma="Μωυσεύς" x-strong="G34750" x-morph="Gr,N,....DMS"\w*,
+\w οὕτως|lemma="οὕτως" x-strong="G37790" x-morph="Gr,D,......."\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w οὗτοι|lemma="οὗτος" x-strong="G37780" x-morph="Gr,R,....NMP"\w*
+\w ἀνθίστανται|lemma="ἀνθίστημι" x-strong="G04360" x-morph="Gr,V,IPM3..P"\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w ἀληθείᾳ|lemma="ἀλήθεια" x-strong="G02250" x-morph="Gr,N,....DFS"\w*,
+\w ἄνθρωποι|lemma="ἄνθρωπος" x-strong="G04440" x-morph="Gr,N,....NMP"\w*
+\w κατεφθαρμένοι|lemma="καταφθείρω" x-strong="G27040" x-morph="Gr,V,PEP.NMP"\w*
+\w τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w νοῦν|lemma="νοῦς" x-strong="G35630" x-morph="Gr,N,....AMS"\w*,
+\w ἀδόκιμοι|lemma="ἀδόκιμος" x-strong="G00960" x-morph="Gr,S,....NMP"\w*
+\w περὶ|lemma="περί" x-strong="G40120" x-morph="Gr,P,......."\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w πίστιν|lemma="πίστις" x-strong="G41020" x-morph="Gr,N,....AFS"\w*.
+
+\v 9
+\w Ἀλλʼ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w οὐ|lemma="οὐ" x-strong="G37560" x-morph="Gr,D,......."\w*
+\w προκόψουσιν|lemma="προκόπτω" x-strong="G42980" x-morph="Gr,V,IFA3..P"\w*
+\w ἐπὶ|lemma="ἐπί" x-strong="G19090" x-morph="Gr,P,......."\w*
+\w πλεῖον|lemma="πλεῖον" x-strong="G41175" x-morph="Gr,D,......."\w*,
+\w ἡ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NFS"\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w ἄνοια|lemma="ἄνοια" x-strong="G04540" x-morph="Gr,N,....NFS"\w*
+\w αὐτῶν|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMP"\w*
+\w ἔκδηλος|lemma="ἔκδηλος" x-strong="G15520" x-morph="Gr,S,....NFS"\w*
+\w ἔσται|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IFM3..S"\w*
+\w πᾶσιν|lemma="πᾶς" x-strong="G39560" x-morph="Gr,S,....DMP"\w*,
+\w ὡς|lemma="ὡς" x-strong="G56130" x-morph="Gr,C,......."\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w ἡ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....NFS"\w*
+\w ἐκείνων|lemma="ἐκεῖνος" x-strong="G15650" x-morph="Gr,R,....GMP"\w*
+\w ἐγένετο|lemma="γίνομαι" x-strong="G10960" x-morph="Gr,V,IAM3..S"\w*.
+
+\p 
+\v 10
+\w Σὺ|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2N.S"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w παρηκολούθησάς|lemma="παρακολουθέω" x-strong="G38770" x-morph="Gr,V,IAA2..S"\w*
+\w μου|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w διδασκαλίᾳ|lemma="διδασκαλία" x-strong="G13190" x-morph="Gr,N,....DFS"\w*,
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w ἀγωγῇ|lemma="ἀγωγή" x-strong="G00720" x-morph="Gr,N,....DFS"\w*,
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w προθέσει|lemma="πρόθεσις" x-strong="G42860" x-morph="Gr,N,....DFS"\w*,
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w πίστει|lemma="πίστις" x-strong="G41020" x-morph="Gr,N,....DFS"\w*,
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w μακροθυμίᾳ|lemma="μακροθυμία" x-strong="G31150" x-morph="Gr,N,....DFS"\w*,
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w ἀγάπῃ|lemma="ἀγάπη" x-strong="G00260" x-morph="Gr,N,....DFS"\w*,
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w ὑπομονῇ|lemma="ὑπομονή" x-strong="G52810" x-morph="Gr,N,....DFS"\w*,
+
+\v 11
+\w τοῖς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DMP"\w*
+\w διωγμοῖς|lemma="διωγμός" x-strong="G13750" x-morph="Gr,N,....DMP"\w*,
+\w τοῖς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DNP"\w*
+\w παθήμασιν|lemma="πάθημα" x-strong="G38040" x-morph="Gr,N,....DNP"\w*,
+\w οἷά|lemma="οἷος" x-strong="G36340" x-morph="Gr,R,....NNP"\w*
+\w μοι|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.S"\w*
+\w ἐγένετο|lemma="γίνομαι" x-strong="G10960" x-morph="Gr,V,IAM3..S"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w Ἀντιοχείᾳ|lemma="Ἀντιόχεια" x-strong="G04900" x-morph="Gr,N,....DFS"\w*,
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w Ἰκονίῳ|lemma="Ἰκόνιον" x-strong="G24300" x-morph="Gr,N,....DNS"\w*,
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w Λύστροις|lemma="Λύστρα" x-strong="G30820" x-morph="Gr,N,....DNP"\w*,
+\w οἵους|lemma="οἷος" x-strong="G36340" x-morph="Gr,E,....AMP"\w*
+\w διωγμοὺς|lemma="διωγμός" x-strong="G13750" x-morph="Gr,N,....AMP"\w*
+\w ὑπήνεγκα|lemma="ὑποφέρω" x-strong="G52970" x-morph="Gr,V,IAA1..S"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἐκ|lemma="ἐκ" x-strong="G15370" x-morph="Gr,P,......."\w*
+\w πάντων|lemma="πᾶς" x-strong="G39560" x-morph="Gr,S,....GNP"\w*,
+\w με|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*
+\w ἐρρύσατο|lemma="ῥύομαι" x-strong="G45060" x-morph="Gr,V,IAM3..S"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Κύριος|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*.
+
+\v 12
+\w Καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w πάντες|lemma="πᾶς" x-strong="G39560" x-morph="Gr,E,....NMP"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w οἱ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....NMP"\w*
+\w θέλοντες|lemma="θέλω" x-strong="G23090" x-morph="Gr,V,PPA.NMP"\w*
+\w ζῆν|lemma="ζάω" x-strong="G21980" x-morph="Gr,V,NPA...."\w*
+\w εὐσεβῶς|lemma="εὐσεβῶς" x-strong="G21530" x-morph="Gr,D,......."\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+˚\w Χριστῷ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....DMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....DMS"\w*
+\w διωχθήσονται|lemma="διώκω" x-strong="G13770" x-morph="Gr,V,IFP3..P"\w*.
+
+\v 13
+\w Πονηροὶ|lemma="πονηρός" x-strong="G41900" x-morph="Gr,A,....NMP"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w ἄνθρωποι|lemma="ἄνθρωπος" x-strong="G04440" x-morph="Gr,N,....NMP"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w γόητες|lemma="γόης" x-strong="G11140" x-morph="Gr,N,....NMP"\w*
+\w προκόψουσιν|lemma="προκόπτω" x-strong="G42980" x-morph="Gr,V,IFA3..P"\w*
+\w ἐπὶ|lemma="ἐπί" x-strong="G19090" x-morph="Gr,P,......."\w*
+\w τὸ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....ANS"\w*
+\w χεῖρον|lemma="χείρων" x-strong="G55010" x-morph="Gr,A,....ANS"\w*,
+\w πλανῶντες|lemma="πλανάω" x-strong="G41050" x-morph="Gr,V,PPA.NMP"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w πλανώμενοι|lemma="πλανάω" x-strong="G41050" x-morph="Gr,V,PPP.NMP"\w*.
+
+\v 14
+\w Σὺ|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2N.S"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w μένε|lemma="μένω" x-strong="G33060" x-morph="Gr,V,MPA2..S"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w οἷς|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....DNP"\w*
+\w ἔμαθες|lemma="μανθάνω" x-strong="G31290" x-morph="Gr,V,IAA2..S"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἐπιστώθης|lemma="πιστόω" x-strong="G41040" x-morph="Gr,V,IAP2..S"\w*,
+\w εἰδὼς|lemma="εἴδω" x-strong="G14920" x-morph="Gr,V,PEA.NMS"\w*
+\w παρὰ|lemma="παρά" x-strong="G38440" x-morph="Gr,P,......."\w*
+\w τίνων|lemma="τίς" x-strong="G51010" x-morph="Gr,R,....GMP"\w*
+\w ἔμαθες|lemma="μανθάνω" x-strong="G31290" x-morph="Gr,V,IAA2..S"\w*,
+
+\v 15
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ὅτι|lemma="ὅτι" x-strong="G37540" x-morph="Gr,C,......."\w*
+\w ἀπὸ|lemma="ἀπό" x-strong="G05750" x-morph="Gr,P,......."\w*
+\w βρέφους|lemma="βρέφος" x-strong="G10250" x-morph="Gr,N,....GNS"\w*
+\w τὰ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....ANP"\w*
+\w ἱερὰ|lemma="ἱερός" x-strong="G24130" x-morph="Gr,A,....ANP"\w*
+\w γράμματα|lemma="γράμμα" x-strong="G11210" x-morph="Gr,N,....ANP"\w*
+\w οἶδας|lemma="εἴδω" x-strong="G14920" x-morph="Gr,V,IEA2..S"\w*,
+\w τὰ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....ANP"\w*
+\w δυνάμενά|lemma="δύναμαι" x-strong="G14100" x-morph="Gr,V,PPM.ANP"\w*
+\w σε|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2A.S"\w*
+\w σοφίσαι|lemma="σοφίζω" x-strong="G46790" x-morph="Gr,V,NAA...."\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w σωτηρίαν|lemma="σωτηρία" x-strong="G49910" x-morph="Gr,N,....AFS"\w*
+\w διὰ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w πίστεως|lemma="πίστις" x-strong="G41020" x-morph="Gr,N,....GFS"\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....GFS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+˚\w Χριστῷ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....DMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....DMS"\w*.
+
+\v 16
+\w Πᾶσα|lemma="πᾶς" x-strong="G39560" x-morph="Gr,E,....NFS"\w*
+\w Γραφὴ|lemma="γραφή" x-strong="G11240" x-morph="Gr,N,....NFS"\w*
+\w θεόπνευστος|lemma="θεόπνευστος" x-strong="G23150" x-morph="Gr,S,....NFS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ὠφέλιμος|lemma="ὠφέλιμος" x-strong="G56240" x-morph="Gr,S,....NFS"\w*
+\w πρὸς|lemma="πρός" x-strong="G43140" x-morph="Gr,P,......."\w*
+\w διδασκαλίαν|lemma="διδασκαλία" x-strong="G13190" x-morph="Gr,N,....AFS"\w*,
+\w πρὸς|lemma="πρός" x-strong="G43140" x-morph="Gr,P,......."\w*
+\w ἐλεγμόν|lemma="ἐλεγμός" x-strong="G16497" x-morph="Gr,N,....AMS"\w*,
+\w πρὸς|lemma="πρός" x-strong="G43140" x-morph="Gr,P,......."\w*
+\w ἐπανόρθωσιν|lemma="ἐπανόρθωσις" x-strong="G18820" x-morph="Gr,N,....AFS"\w*,
+\w πρὸς|lemma="πρός" x-strong="G43140" x-morph="Gr,P,......."\w*
+\w παιδείαν|lemma="παιδεία" x-strong="G38090" x-morph="Gr,N,....AFS"\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....AFS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w δικαιοσύνῃ|lemma="δικαιοσύνη" x-strong="G13430" x-morph="Gr,N,....DFS"\w*,
+
+\v 17
+\w ἵνα|lemma="ἵνα" x-strong="G24430" x-morph="Gr,C,......."\w*
+\w ἄρτιος|lemma="ἄρτιος" x-strong="G07390" x-morph="Gr,S,....NMS"\w*
+\w ᾖ|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,SPA3..S"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+˚\w Θεοῦ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....GMS"\w*
+\w ἄνθρωπος|lemma="ἄνθρωπος" x-strong="G04440" x-morph="Gr,N,....NMS"\w*,
+\w πρὸς|lemma="πρός" x-strong="G43140" x-morph="Gr,P,......."\w*
+\w πᾶν|lemma="πᾶς" x-strong="G39560" x-morph="Gr,E,....ANS"\w*
+\w ἔργον|lemma="ἔργον" x-strong="G20410" x-morph="Gr,N,....ANS"\w*
+\w ἀγαθὸν|lemma="ἀγαθός" x-strong="G00180" x-morph="Gr,A,....ANS"\w*
+\w ἐξηρτισμένος|lemma="ἐξαρτίζω" x-strong="G18220" x-morph="Gr,V,PEP.NMS"\w*.
+
+\c 4
+
+\p 
+\v 1
+\w Διαμαρτύρομαι|lemma="διαμαρτύρομαι" x-strong="G12630" x-morph="Gr,V,IPM1..S"\w*
+\w ἐνώπιον|lemma="ἐνώπιον" x-strong="G17990" x-morph="Gr,P,......."\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMS"\w*
+˚\w Θεοῦ|lemma="θεός" x-strong="G23160" x-morph="Gr,N,....GMS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+˚\w Χριστοῦ|lemma="χριστός" x-strong="G55470" x-morph="Gr,N,....GMS"\w*
+˚\w Ἰησοῦ|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....GMS"\w*,
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....GMS"\w*
+\w μέλλοντος|lemma="μέλλω" x-strong="G31950" x-morph="Gr,V,PPA.GMS"\w*
+\w κρίνειν|lemma="κρίνω" x-strong="G29190" x-morph="Gr,V,NPA...."\w*
+\w ζῶντας|lemma="ζάω" x-strong="G21980" x-morph="Gr,V,PPA.AMP"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w νεκρούς|lemma="νεκρός" x-strong="G34980" x-morph="Gr,S,....AMP"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w ἐπιφάνειαν|lemma="ἐπιφάνεια" x-strong="G20150" x-morph="Gr,N,....AFS"\w*
+\w αὐτοῦ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w βασιλείαν|lemma="βασιλεία" x-strong="G09320" x-morph="Gr,N,....AFS"\w*
+\w αὐτοῦ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMS"\w*:
+
+\v 2
+\w κήρυξον|lemma="κηρύσσω" x-strong="G27840" x-morph="Gr,V,MAA2..S"\w*
+\w τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w λόγον|lemma="λόγος" x-strong="G30560" x-morph="Gr,N,....AMS"\w*,
+\w ἐπίστηθι|lemma="ἐφίστημι" x-strong="G21860" x-morph="Gr,V,MAA2..S"\w*
+\w εὐκαίρως|lemma="εὐκαίρως" x-strong="G21220" x-morph="Gr,D,......."\w*,
+\w ἀκαίρως|lemma="ἀκαίρως" x-strong="G01710" x-morph="Gr,D,......."\w*,
+\w ἔλεγξον|lemma="ἐλέγχω" x-strong="G16510" x-morph="Gr,V,MAA2..S"\w*,
+\w ἐπιτίμησον|lemma="ἐπιτιμάω" x-strong="G20080" x-morph="Gr,V,MAA2..S"\w*,
+\w παρακάλεσον|lemma="παρακαλέω" x-strong="G38700" x-morph="Gr,V,MAA2..S"\w*,
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w πάσῃ|lemma="πᾶς" x-strong="G39560" x-morph="Gr,E,....DFS"\w*
+\w μακροθυμίᾳ|lemma="μακροθυμία" x-strong="G31150" x-morph="Gr,N,....DFS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w διδαχῇ|lemma="διδαχή" x-strong="G13220" x-morph="Gr,N,....DFS"\w*.
+
+\v 3
+\w Ἔσται|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IFM3..S"\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w καιρὸς|lemma="καιρός" x-strong="G25400" x-morph="Gr,N,....NMS"\w*
+\w ὅτε|lemma="ὅτε" x-strong="G37530" x-morph="Gr,R,......."\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFS"\w*
+\w ὑγιαινούσης|lemma="ὑγιαίνω" x-strong="G51980" x-morph="Gr,V,PPA.GFS"\w*
+\w διδασκαλίας|lemma="διδασκαλία" x-strong="G13190" x-morph="Gr,N,....GFS"\w*
+\w οὐκ|lemma="οὐ" x-strong="G37560" x-morph="Gr,C,......."\w*
+\w ἀνέξονται|lemma="ἀνέχω" x-strong="G04300" x-morph="Gr,V,IFM3..P"\w*,
+\w ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w κατὰ|lemma="κατά" x-strong="G25960" x-morph="Gr,P,......."\w*
+\w τὰς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFP"\w*
+\w ἰδίας|lemma="ἴδιος" x-strong="G23980" x-morph="Gr,E,....AFP"\w*
+\w ἐπιθυμίας|lemma="ἐπιθυμία" x-strong="G19390" x-morph="Gr,N,....AFP"\w*,
+\w ἑαυτοῖς|lemma="ἑαυτοῦ" x-strong="G14380" x-morph="Gr,R,...3DMP"\w*
+\w ἐπισωρεύσουσιν|lemma="ἐπισωρεύω" x-strong="G20020" x-morph="Gr,V,IFA3..P"\w*
+\w διδασκάλους|lemma="διδάσκαλος" x-strong="G13200" x-morph="Gr,N,....AMP"\w*,
+\w κνηθόμενοι|lemma="κνήθω" x-strong="G28330" x-morph="Gr,V,PPP.NMP"\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w ἀκοήν|lemma="ἀκοή" x-strong="G01890" x-morph="Gr,N,....AFS"\w*,
+
+\v 4
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀπὸ|lemma="ἀπό" x-strong="G05750" x-morph="Gr,P,......."\w*
+\w μὲν|lemma="μέν" x-strong="G33030" x-morph="Gr,C,......."\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFS"\w*
+\w ἀληθείας|lemma="ἀλήθεια" x-strong="G02250" x-morph="Gr,N,....GFS"\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w ἀκοὴν|lemma="ἀκοή" x-strong="G01890" x-morph="Gr,N,....AFS"\w*
+\w ἀποστρέψουσιν|lemma="ἀποστρέφω" x-strong="G06540" x-morph="Gr,V,IFA3..P"\w*,
+\w ἐπὶ|lemma="ἐπί" x-strong="G19090" x-morph="Gr,P,......."\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w τοὺς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMP"\w*
+\w μύθους|lemma="μῦθος" x-strong="G34540" x-morph="Gr,N,....AMP"\w*
+\w ἐκτραπήσονται|lemma="ἐκτρέπω" x-strong="G16240" x-morph="Gr,V,IFP3..P"\w*.
+
+\v 5
+\w Σὺ|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2N.S"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w νῆφε|lemma="νήφω" x-strong="G35250" x-morph="Gr,V,MPA2..S"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w πᾶσιν|lemma="πᾶς" x-strong="G39560" x-morph="Gr,S,....DNP"\w*,
+\w κακοπάθησον|lemma="κακοπαθέω" x-strong="G25530" x-morph="Gr,V,MAA2..S"\w*,
+\w ἔργον|lemma="ἔργον" x-strong="G20410" x-morph="Gr,N,....ANS"\w*
+\w ποίησον|lemma="ποιέω" x-strong="G41600" x-morph="Gr,V,MAA2..S"\w*
+\w εὐαγγελιστοῦ|lemma="εὐαγγελιστής" x-strong="G20990" x-morph="Gr,N,....GMS"\w*,
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w διακονίαν|lemma="διακονία" x-strong="G12480" x-morph="Gr,N,....AFS"\w*
+\w σου|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2G.S"\w*
+\w πληροφόρησον|lemma="πληροφορέω" x-strong="G41350" x-morph="Gr,V,MAA2..S"\w*.
+
+\p 
+\v 6
+\w Ἐγὼ|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1N.S"\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w ἤδη|lemma="ἤδη" x-strong="G22350" x-morph="Gr,D,......."\w*
+\w σπένδομαι|lemma="σπένδω" x-strong="G46890" x-morph="Gr,V,IPP1..S"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w καιρὸς|lemma="καιρός" x-strong="G25400" x-morph="Gr,N,....NMS"\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFS"\w*
+\w ἀναλύσεώς|lemma="ἀνάλυσις" x-strong="G03590" x-morph="Gr,N,....GFS"\w*
+\w μου|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*
+\w ἐφέστηκεν|lemma="ἐφίστημι" x-strong="G21860" x-morph="Gr,V,IEA3..S"\w*.
+
+\v 7
+\w Τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w καλὸν|lemma="καλός" x-strong="G25700" x-morph="Gr,A,....AMS"\w*
+\w ἀγῶνα|lemma="ἀγών" x-strong="G00730" x-morph="Gr,N,....AMS"\w*
+\w ἠγώνισμαι|lemma="ἀγωνίζομαι" x-strong="G00750" x-morph="Gr,V,IEM1..S"\w*,
+\w τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w δρόμον|lemma="δρόμος" x-strong="G14080" x-morph="Gr,N,....AMS"\w*
+\w τετέλεκα|lemma="τελέω" x-strong="G50550" x-morph="Gr,V,IEA1..S"\w*,
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w πίστιν|lemma="πίστις" x-strong="G41020" x-morph="Gr,N,....AFS"\w*
+\w τετήρηκα|lemma="τηρέω" x-strong="G50830" x-morph="Gr,V,IEA1..S"\w*.
+
+\v 8
+\w Λοιπὸν|lemma="λοιπόν" x-strong="G30630" x-morph="Gr,D,......."\w*
+\w ἀπόκειταί|lemma="ἀπόκειμαι" x-strong="G06060" x-morph="Gr,V,IPM3..S"\w*
+\w μοι|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.S"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w τῆς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GFS"\w*
+\w δικαιοσύνης|lemma="δικαιοσύνη" x-strong="G13430" x-morph="Gr,N,....GFS"\w*
+\w στέφανος|lemma="στέφανος" x-strong="G47350" x-morph="Gr,N,....NMS"\w*,
+\w ὃν|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....AMS"\w*
+\w ἀποδώσει|lemma="ἀποδίδωμι" x-strong="G05910" x-morph="Gr,V,IFA3..S"\w*
+\w μοι|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.S"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Κύριος|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*,
+\w ἐκείνῃ|lemma="ἐκεῖνος" x-strong="G15650" x-morph="Gr,E,....DFS"\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w ἡμέρᾳ|lemma="ἡμέρα" x-strong="G22500" x-morph="Gr,N,....DFS"\w*,
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w δίκαιος|lemma="δίκαιος" x-strong="G13420" x-morph="Gr,A,....NMS"\w*
+\w κριτής|lemma="κριτής" x-strong="G29230" x-morph="Gr,N,....NMS"\w*,
+\w οὐ|lemma="οὐ" x-strong="G37560" x-morph="Gr,C,......."\w*
+\w μόνον|lemma="μόνον" x-strong="G34400" x-morph="Gr,D,......."\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w ἐμοὶ|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.S"\w*,
+\w ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w πᾶσιν|lemma="πᾶς" x-strong="G39560" x-morph="Gr,S,....DMP"\w*
+\w τοῖς|lemma="ὁ" x-strong="G35880" x-morph="Gr,R,....DMP"\w*
+\w ἠγαπηκόσι|lemma="ἀγαπάω" x-strong="G00250" x-morph="Gr,V,PEA.DMP"\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w ἐπιφάνειαν|lemma="ἐπιφάνεια" x-strong="G20150" x-morph="Gr,N,....AFS"\w*
+\w αὐτοῦ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMS"\w*.
+
+\p 
+\v 9
+\w Σπούδασον|lemma="σπουδάζω" x-strong="G47040" x-morph="Gr,V,MAA2..S"\w*
+\w ἐλθεῖν|lemma="ἔρχομαι" x-strong="G20640" x-morph="Gr,V,NAA...."\w*
+\w πρός|lemma="πρός" x-strong="G43140" x-morph="Gr,P,......."\w*
+\w με|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*
+\w ταχέως|lemma="ταχέως" x-strong="G50300" x-morph="Gr,D,......."\w*·
+
+\v 10
+\w Δημᾶς|lemma="Δημᾶς" x-strong="G12140" x-morph="Gr,N,....NMS"\w*
+\w γάρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w με|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*
+\w ἐγκατέλειπεν|lemma="ἐγκαταλείπω" x-strong="G14590" x-morph="Gr,V,IIA3..S"\w*,
+\w ἀγαπήσας|lemma="ἀγαπάω" x-strong="G00250" x-morph="Gr,V,PAA.NMS"\w*
+\w τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w νῦν|lemma="νῦν" x-strong="G35680" x-morph="Gr,D,......."\w*
+\w αἰῶνα|lemma="αἰών" x-strong="G01650" x-morph="Gr,N,....AMS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἐπορεύθη|lemma="πορεύω" x-strong="G41980" x-morph="Gr,V,IAP3..S"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w Θεσσαλονίκην|lemma="Θεσσαλονίκη" x-strong="G23320" x-morph="Gr,N,....AFS"\w*,
+\w Κρήσκης|lemma="Κρήσκης" x-strong="G29130" x-morph="Gr,N,....NMS"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w Γαλατίαν|lemma="Γαλατία" x-strong="G10530" x-morph="Gr,N,....AFS"\w*,
+\w Τίτος|lemma="Τίτος" x-strong="G51030" x-morph="Gr,N,....NMS"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w Δαλματίαν|lemma="Δαλματία" x-strong="G11490" x-morph="Gr,N,....AFS"\w*.
+
+\v 11
+\w Λουκᾶς|lemma="Λουκᾶς" x-strong="G30650" x-morph="Gr,N,....NMS"\w*
+\w ἐστιν|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IPA3..S"\w*
+\w μόνος|lemma="μόνος" x-strong="G34410" x-morph="Gr,S,....NMS"\w*
+\w μετʼ|lemma="μετά" x-strong="G33260" x-morph="Gr,P,......."\w*
+\w ἐμοῦ|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*.
+\w Μᾶρκον|lemma="Μᾶρκος" x-strong="G31380" x-morph="Gr,N,....AMS"\w*
+\w ἀναλαβὼν|lemma="ἀναλαμβάνω" x-strong="G03530" x-morph="Gr,V,PAA.NMS"\w*,
+\w ἄγε|lemma="ἄγω" x-strong="G00710" x-morph="Gr,V,MPA2..S"\w*
+\w μετὰ|lemma="μετά" x-strong="G33260" x-morph="Gr,P,......."\w*
+\w σεαυτοῦ|lemma="σεαυτοῦ" x-strong="G45720" x-morph="Gr,R,...2GMS"\w*,
+\w ἔστιν|lemma="εἰμί" x-strong="G15100" x-morph="Gr,V,IPA3..S"\w*
+\w γάρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w μοι|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.S"\w*
+\w εὔχρηστος|lemma="εὔχρηστος" x-strong="G21730" x-morph="Gr,S,....NMS"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w διακονίαν|lemma="διακονία" x-strong="G12480" x-morph="Gr,N,....AFS"\w*.
+
+\v 12
+\w Τυχικὸν|lemma="Τυχικός" x-strong="G51900" x-morph="Gr,N,....AMS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w ἀπέστειλα|lemma="ἀποστέλλω" x-strong="G06490" x-morph="Gr,V,IAA1..S"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w Ἔφεσον|lemma="Ἔφεσος" x-strong="G21810" x-morph="Gr,N,....AFS"\w*.
+
+\v 13
+\w Τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w φελόνην|lemma="φελόνης" x-strong="G53410" x-morph="Gr,N,....AMS"\w*
+\w ὃν|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....AMS"\w*
+\w ἀπέλιπον|lemma="ἀπολείπω" x-strong="G06200" x-morph="Gr,V,IAA1..S"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w Τρῳάδι|lemma="Τρῳάς" x-strong="G51740" x-morph="Gr,N,....DFS"\w*
+\w παρὰ|lemma="παρά" x-strong="G38440" x-morph="Gr,P,......."\w*
+\w Κάρπῳ|lemma="Κάρπος" x-strong="G25910" x-morph="Gr,N,....DMS"\w*,
+\w ἐρχόμενος|lemma="ἔρχομαι" x-strong="G20640" x-morph="Gr,V,PPM.NMS"\w*
+\w φέρε|lemma="φέρω" x-strong="G53420" x-morph="Gr,V,MPA2..S"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w τὰ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....ANP"\w*
+\w βιβλία|lemma="βιβλίον" x-strong="G09750" x-morph="Gr,N,....ANP"\w*,
+\w μάλιστα|lemma="μάλιστα" x-strong="G31220" x-morph="Gr,D,......."\w*
+\w τὰς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFP"\w*
+\w μεμβράνας|lemma="μεμβράνα" x-strong="G32000" x-morph="Gr,N,....AFP"\w*.
+
+\v 14
+\w Ἀλέξανδρος|lemma="Ἀλέξανδρος" x-strong="G02230" x-morph="Gr,N,....NMS"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w χαλκεὺς|lemma="χαλκεύς" x-strong="G54710" x-morph="Gr,N,....NMS"\w*,
+\w πολλά|lemma="πολλός" x-strong="G41830" x-morph="Gr,A,....ANP"\w*
+\w μοι|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.S"\w*
+\w κακὰ|lemma="κακός" x-strong="G25560" x-morph="Gr,S,....ANP"\w*
+\w ἐνεδείξατο|lemma="ἐνδεικνύω" x-strong="G17310" x-morph="Gr,V,IAM3..S"\w*·
+\w ἀποδώσει|lemma="ἀποδίδωμι" x-strong="G05910" x-morph="Gr,V,IFA3..S"\w*
+\w αὐτῷ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3DMS"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Κύριος|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*
+\w κατὰ|lemma="κατά" x-strong="G25960" x-morph="Gr,P,......."\w*
+\w τὰ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....ANP"\w*
+\w ἔργα|lemma="ἔργον" x-strong="G20410" x-morph="Gr,N,....ANP"\w*
+\w αὐτοῦ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMS"\w*·
+
+\v 15
+\w ὃν|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....AMS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,D,......."\w*
+\w σὺ|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2N.S"\w*
+\w φυλάσσου|lemma="φυλάσσω" x-strong="G54420" x-morph="Gr,V,MPM2..S"\w*,
+\w λίαν|lemma="λίαν" x-strong="G30290" x-morph="Gr,D,......."\w*
+\w γὰρ|lemma="γάρ" x-strong="G10630" x-morph="Gr,C,......."\w*
+\w ἀντέστη|lemma="ἀνθίστημι" x-strong="G04360" x-morph="Gr,V,IAA3..S"\w*
+\w τοῖς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DMP"\w*
+\w ἡμετέροις|lemma="ἡμέτερος" x-strong="G22510" x-morph="Gr,E,...1DMP"\w*
+\w λόγοις|lemma="λόγος" x-strong="G30560" x-morph="Gr,N,....DMP"\w*.
+
+\p 
+\v 16
+\w Ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w τῇ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....DFS"\w*
+\w πρώτῃ|lemma="πρῶτος" x-strong="G44130" x-morph="Gr,S,....DFS"\w*
+\w μου|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*
+\w ἀπολογίᾳ|lemma="ἀπολογία" x-strong="G06270" x-morph="Gr,N,....DFS"\w*,
+\w οὐδείς|lemma="οὐδείς" x-strong="G37620" x-morph="Gr,R,....NMS"\w*
+\w μοι|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.S"\w*
+\w παρεγένετο|lemma="παραγίνομαι" x-strong="G38540" x-morph="Gr,V,IAM3..S"\w*,
+\w ἀλλὰ|lemma="ἀλλά" x-strong="G02350" x-morph="Gr,C,......."\w*
+\w πάντες|lemma="πᾶς" x-strong="G39560" x-morph="Gr,S,....NMP"\w*
+\w με|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*
+\w ἐγκατέλιπον|lemma="ἐγκαταλείπω" x-strong="G14590" x-morph="Gr,V,IAA3..P"\w*·
+\w μὴ|lemma="μή" x-strong="G33610" x-morph="Gr,D,......."\w*
+\w αὐτοῖς|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3DMP"\w*
+\w λογισθείη|lemma="λογίζομαι" x-strong="G30490" x-morph="Gr,V,OAP3..S"\w*.
+
+\v 17
+\w Ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+˚\w Κύριός|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*
+\w μοι|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1D.S"\w*
+\w παρέστη|lemma="παρίστημι" x-strong="G39360" x-morph="Gr,V,IAA3..S"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἐνεδυνάμωσέν|lemma="ἐνδυναμόω" x-strong="G17430" x-morph="Gr,V,IAA3..S"\w*
+\w με|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*,
+\w ἵνα|lemma="ἵνα" x-strong="G24430" x-morph="Gr,C,......."\w*
+\w διʼ|lemma="διά" x-strong="G12230" x-morph="Gr,P,......."\w*
+\w ἐμοῦ|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1G.S"\w*
+\w τὸ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NNS"\w*
+\w κήρυγμα|lemma="κήρυγμα" x-strong="G27820" x-morph="Gr,N,....NNS"\w*
+\w πληροφορηθῇ|lemma="πληροφορέω" x-strong="G41350" x-morph="Gr,V,SAP3..S"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἀκούσωσιν|lemma="ἀκούω" x-strong="G01910" x-morph="Gr,V,SAA3..P"\w*
+\w πάντα|lemma="πᾶς" x-strong="G39560" x-morph="Gr,E,....NNP"\w*
+\w τὰ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NNP"\w*
+\w ἔθνη|lemma="ἔθνος" x-strong="G14840" x-morph="Gr,N,....NNP"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w ἐρρύσθην|lemma="ῥύομαι" x-strong="G45060" x-morph="Gr,V,IAP1..S"\w*
+\w ἐκ|lemma="ἐκ" x-strong="G15370" x-morph="Gr,P,......."\w*
+\w στόματος|lemma="στόμα" x-strong="G47500" x-morph="Gr,N,....GNS"\w*
+\w λέοντος|lemma="λέων" x-strong="G30230" x-morph="Gr,N,....GMS"\w*.
+
+\v 18
+\w Ῥύσεταί|lemma="ῥύομαι" x-strong="G45060" x-morph="Gr,V,IFM3..S"\w*
+\w με|lemma="ἐγώ" x-strong="G14730" x-morph="Gr,R,...1A.S"\w*
+\w ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Κύριος|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*
+\w ἀπὸ|lemma="ἀπό" x-strong="G05750" x-morph="Gr,P,......."\w*
+\w παντὸς|lemma="πᾶς" x-strong="G39560" x-morph="Gr,E,....GNS"\w*
+\w ἔργου|lemma="ἔργον" x-strong="G20410" x-morph="Gr,N,....GNS"\w*
+\w πονηροῦ|lemma="πονηρός" x-strong="G41900" x-morph="Gr,A,....GNS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w σώσει|lemma="σῴζω" x-strong="G49820" x-morph="Gr,V,IFA3..S"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w βασιλείαν|lemma="βασιλεία" x-strong="G09320" x-morph="Gr,N,....AFS"\w*
+\w αὐτοῦ|lemma="αὐτός" x-strong="G08460" x-morph="Gr,R,...3GMS"\w*
+\w τὴν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AFS"\w*
+\w ἐπουράνιον|lemma="ἐπουράνιος" x-strong="G20320" x-morph="Gr,A,....AFS"\w*·
+\w ᾧ|lemma="ὅς" x-strong="G37390" x-morph="Gr,R,....DMS"\w*
+\w ἡ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NFS"\w*
+\w δόξα|lemma="δόξα" x-strong="G13910" x-morph="Gr,N,....NFS"\w*
+\w εἰς|lemma="εἰς" x-strong="G15190" x-morph="Gr,P,......."\w*
+\w τοὺς|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMP"\w*
+\w αἰῶνας|lemma="αἰών" x-strong="G01650" x-morph="Gr,N,....AMP"\w*
+\w τῶν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GMP"\w*
+\w αἰώνων|lemma="αἰών" x-strong="G01650" x-morph="Gr,N,....GMP"\w*.
+\w Ἀμήν|lemma="ἀμήν" x-strong="G02810" x-morph="Gr,I,......."\w*!
+
+\p 
+\v 19
+\w Ἄσπασαι|lemma="ἀσπάζομαι" x-strong="G07820" x-morph="Gr,V,MAM2..S"\w*
+\w Πρίσκαν|lemma="Πρίσκα" x-strong="G42510" x-morph="Gr,N,....AFS"\w*
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w Ἀκύλαν|lemma="Ἀκύλας" x-strong="G02070" x-morph="Gr,N,....AMS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w τὸν|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....AMS"\w*
+\w Ὀνησιφόρου|lemma="Ὀνησίφορος" x-strong="G36830" x-morph="Gr,N,....GMS"\w*
+\w οἶκον|lemma="οἶκος" x-strong="G36240" x-morph="Gr,N,....AMS"\w*.
+
+\v 20
+\w Ἔραστος|lemma="Ἔραστος" x-strong="G20370" x-morph="Gr,N,....NMS"\w*
+\w ἔμεινεν|lemma="μένω" x-strong="G33060" x-morph="Gr,V,IAA3..S"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w Κορίνθῳ|lemma="Κόρινθος" x-strong="G28820" x-morph="Gr,N,....DFS"\w*,
+\w Τρόφιμον|lemma="Τρόφιμος" x-strong="G51610" x-morph="Gr,N,....AMS"\w*
+\w δὲ|lemma="δέ" x-strong="G11610" x-morph="Gr,C,......."\w*
+\w ἀπέλιπον|lemma="ἀπολείπω" x-strong="G06200" x-morph="Gr,V,IAA1..S"\w*
+\w ἐν|lemma="ἐν" x-strong="G17220" x-morph="Gr,P,......."\w*
+\w Μιλήτῳ|lemma="Μίλητος" x-strong="G33990" x-morph="Gr,N,....DFS"\w*
+\w ἀσθενοῦντα|lemma="ἀσθενέω" x-strong="G07700" x-morph="Gr,V,PPA.AMS"\w*.
+
+\v 21
+\w Σπούδασον|lemma="σπουδάζω" x-strong="G47040" x-morph="Gr,V,MAA2..S"\w*
+\w πρὸ|lemma="πρό" x-strong="G42530" x-morph="Gr,P,......."\w*
+\w χειμῶνος|lemma="χειμών" x-strong="G54940" x-morph="Gr,N,....GMS"\w*
+\w ἐλθεῖν|lemma="ἔρχομαι" x-strong="G20640" x-morph="Gr,V,NAA...."\w*.
+\w Ἀσπάζεταί|lemma="ἀσπάζομαι" x-strong="G07820" x-morph="Gr,V,IPM3..S"\w*
+\w σε|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2A.S"\w*
+\w Εὔβουλος|lemma="Εὔβουλος" x-strong="G21030" x-morph="Gr,N,....NMS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w Πούδης|lemma="Πούδης" x-strong="G42270" x-morph="Gr,N,....NMS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w Λίνος|lemma="Λίνος" x-strong="G30440" x-morph="Gr,N,....NMS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w Κλαυδία|lemma="Κλαυδία" x-strong="G28030" x-morph="Gr,N,....NFS"\w*,
+\w καὶ|lemma="καί" x-strong="G25320" x-morph="Gr,C,......."\w*
+\w οἱ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMP"\w*
+\w ἀδελφοὶ|lemma="ἀδελφός" x-strong="G00800" x-morph="Gr,N,....NMP"\w*
+\w πάντες|lemma="πᾶς" x-strong="G39560" x-morph="Gr,E,....NMP"\w*.
+
+\p 
+\v 22
+\w Ὁ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NMS"\w*
+˚\w Κύριος|lemma="κύριος" x-strong="G29620" x-morph="Gr,N,....NMS"\w*
+˚\w Ἰησοῦς|lemma="Ἰησοῦς" x-strong="G24240" x-morph="Gr,N,....NMS"\w*
+\w μετὰ|lemma="μετά" x-strong="G33260" x-morph="Gr,P,......."\w*
+\w τοῦ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....GNS"\w*
+\w πνεύματός|lemma="πνεῦμα" x-strong="G41510" x-morph="Gr,N,....GNS"\w*
+\w σου|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2G.S"\w*.
+\w Ἡ|lemma="ὁ" x-strong="G35880" x-morph="Gr,E,....NFS"\w*
+\w χάρις|lemma="χάρις" x-strong="G54850" x-morph="Gr,N,....NFS"\w*
+\w μεθʼ|lemma="μετά" x-strong="G33260" x-morph="Gr,P,......."\w*
+\w ὑμῶν|lemma="σύ" x-strong="G47710" x-morph="Gr,R,...2G.P"\w*.
